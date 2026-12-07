@@ -1,5 +1,7 @@
 # When Should a Shopping Agent Browse, and When Should It Use a Protocol?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917821.svg)](https://doi.org/10.5281/zenodo.24917821)
+
 **Send returns questions and two-variant price checks to the merchant protocol; keep browsing for a single price on a light page and for cheapest-item searches.**
 
 On 300 live Shopify stores, the Universal Commerce Protocol answered read-only shopping questions in 8 to 10 seconds, against 66 to 68 seconds for browsing the accessibility tree, and got 10 to 11 more answers right in every 100. It did not cut the bill: neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer, and on Claude Haiku 5.5 the protocol cost about 3.2 cents per correct answer against 0.8 cents for browsing. The typical protocol run used fewer tokens; a long tail of expensive runs erased that saving.
@@ -44,4 +46,4 @@ This is personal work, not tied to Google. The author is Product and Ecosystem L
 
 ## Licence and citation
 
-Code: Apache License 2.0 (`LICENSE`). Report, figures and data: CC BY 4.0 (`LICENSE-CONTENT.md`). Cite with `CITATION.cff`, or as: Tom Bruno (2026). When Should a Shopping Agent Browse, and When Should It Use a Protocol? https://tbrunoh.github.io/browse-or-protocol/
+Code: Apache License 2.0 (`LICENSE`). Report, figures and data: CC BY 4.0 (`LICENSE-CONTENT.md`). Archived on Zenodo with DOI [10.5281/zenodo.24917821](https://doi.org/10.5281/zenodo.24917821) (all versions; version 1.0.0 is [10.5281/zenodo.24917822](https://doi.org/10.5281/zenodo.24917822)). Cite with `CITATION.cff`, or as: Tom Bruno (2026). When Should a Shopping Agent Browse, and When Should It Use a Protocol? Zenodo. https://doi.org/10.5281/zenodo.24917821
