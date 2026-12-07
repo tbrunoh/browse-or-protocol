@@ -1,10 +1,10 @@
 """Estimator study, BigQuery steps. Every query runs with a cap on bytes billed and prints what it billed.
 Usage: python3 est_sql.py STEP [STEP ...]   steps: dataset regions crux feat setb seta check
 """
-import sys, json
+import os, sys, json
 from google.cloud import bigquery
 from regions import REGION
-P = "publications-516201"; D = f"{P}.est"
+P = os.environ["GCP_PROJECT"]; D = f"{P}.est"
 c = bigquery.Client(project=P)
 TB = int(1e12)
 

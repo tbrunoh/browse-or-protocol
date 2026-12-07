@@ -4,7 +4,7 @@ import json, gzip, hashlib, subprocess, time, random, threading, os
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from google.cloud import storage, bigquery
-P = "publications-516201"; b = storage.Client(project=P).bucket(f"{P}-crawl")
+P = os.environ["GCP_PROJECT"]; b = storage.Client(project=P).bucket(f"{P}-crawl")
 KEY = subprocess.run(["gcloud", "secrets", "versions", "access", "latest", "--secret=Claude"], capture_output=True, text=True, check=True).stdout.strip()
 ids = [r.sample_id for r in bigquery.Client(project=P).query(
     f"SELECT sample_id FROM `{P}.est.render` WHERE outcome = 'ok' AND tok_aria_o200k BETWEEN 50 AND 150000 "

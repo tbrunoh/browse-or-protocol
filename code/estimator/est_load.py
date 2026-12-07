@@ -1,7 +1,7 @@
 """Load Set A and Set B labels from the bucket into BigQuery. Usage: python3 est_load.py setb_tok seta_tok render"""
-import sys
+import os, sys
 from google.cloud import bigquery
-P = "publications-516201"; D = f"{P}.est"; G = f"gs://{P}-crawl"
+P = os.environ["GCP_PROJECT"]; D = f"{P}.est"; G = f"gs://{P}-crawl"
 c = bigquery.Client(project=P)
 SRC = {"setb_tok": f"{G}/est/setb_tok/shard_*.jsonl", "seta_tok": f"{G}/est/seta_tok/shard_*.jsonl",
        "render": f"{G}/est1/us-central1/meta/task_*.jsonl", "render_meta": f"{G}/est/keys/meta_*.jsonl"}

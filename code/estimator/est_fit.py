@@ -3,7 +3,7 @@ Usage: python3 est_fit.py data | fit | h4data | score | h7
 """
 import sys, json, os, glob, hashlib
 import numpy as np, pandas as pd
-P = "publications-516201"
+P = os.environ["GCP_PROJECT"]
 SEED = 20261206
 B = 1000
 QS = [0.05, 0.5, 0.95]

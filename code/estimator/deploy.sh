@@ -1,16 +1,16 @@
 #!/bin/bash
 # Build the Set B images with Cloud Build as the study's runner account, then deploy and run the jobs. Usage: bash deploy.sh build|tok|render
 set -e
-P=publications-516201; R=us-central1
-SA=pub-runner@$P.iam.gserviceaccount.com
+P=${GCP_PROJECT:?set GCP_PROJECT}; R=${REGION:-us-central1}
+SA=${RUN_SA:?set RUN_SA to the service account email}
 IMG=$R-docker.pkg.dev/$P/cloud-run-source-deploy
 B="--service-account projects/$P/serviceAccounts/$SA --gcs-source-staging-dir gs://$P-crawl/build/src --gcs-log-dir gs://$P-crawl/build/logs --region $R --quiet"
 case "$1" in
 build)
-  gcloud builds submit est_tokenize --tag $IMG/est-tokenize:v1 $B
-  gcloud builds submit est_crawl --tag $IMG/est-crawl:v1 $B ;;
+  gcloud builds submit tokenize --tag $IMG/est-tokenize:v1 $B
+  gcloud builds submit render --tag $IMG/est-crawl:v1 $B ;;
 keys)
-  gcloud builds submit est_keys --tag $IMG/est-keys:v1 $B
+  gcloud builds submit keys --tag $IMG/est-keys:v1 $B
   gcloud run jobs deploy est-keys --image $IMG/est-keys:v1 --region $R --tasks 50 --parallelism 50 \
     --max-retries 2 --task-timeout 3600 --cpu 2 --memory 4Gi --service-account $SA --set-env-vars GCP_PROJECT=$P --quiet
   gcloud run jobs execute est-keys --region $R --wait ;;
