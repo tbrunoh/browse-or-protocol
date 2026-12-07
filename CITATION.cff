@@ -6,7 +6,7 @@ authors:
   - family-names: Bruno
     given-names: Tom
     website: "https://tbrunoh.github.io/"
-date-released: "2026-12-06"
+date-released: "2026-12-07"
 doi: 10.5281/zenodo.24917821
 identifiers:
   - type: doi
@@ -20,7 +20,7 @@ identifiers:
     description: Registration on the Open Science Framework
 url: "https://tbrunoh.github.io/browse-or-protocol/"
 abstract: "A preregistered study of 300 live Shopify stores and 136,598 measured web pages. On the stores, the Universal Commerce Protocol answered read-only shopping questions in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing), and on Claude Haiku 5.5 the protocol cost about 3.2 cents per correct answer against 0.8 cents. The protocol cut tokens on returns questions and two-variant price checks and roughly doubled or tripled them on cheapest-item searches; browsing won a single price lookup on pages lighter than about 5,100 accessibility tree tokens. An estimator built from public HTTP Archive fields predicts served HTML tokens within a median 6% and accessibility tree tokens within 22% without a browser; platform explains 6.6 times as much markup variation as country and language combined. A projection onto shop home pages finds the protocol would halve an agent's tokens on a price lookup for 7.8% of African and 5.9% of other pages. This archive holds the report, the registration, run-level and aggregate data, and the code. Registration: https://osf.io/3hnbe"
-version: 1.0.1
+version: 1.0.2
 repository-code: "https://github.com/tbrunoh/browse-or-protocol"
 license: CC-BY-4.0
 keywords:
