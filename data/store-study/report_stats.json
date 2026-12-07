@@ -176,20 +176,20 @@
    "error": 3
   },
   "dist_ucp": {
-   "n": 897,
-   "median": 27230,
-   "mean": 134683,
-   "p90": 552091,
+   "n": 898,
+   "median": 27241,
+   "mean": 135412,
+   "p90": 576106,
    "p99": 1001459,
-   "top5pct_share": 0.349
+   "top5pct_share": 0.347
   },
-  "steps_ucp": 2,
+  "steps_ucp": 2.0,
   "wall_ucp": 7.6,
-  "tooldefs_ucp": 13277,
+  "tooldefs_ucp": 13277.0,
   "outcomes_ucp": {
    "answered": 697,
    "answered_without_tool": 137,
-   "run_token_cap": 43,
+   "run_token_cap": 44,
    "error": 20
   },
   "dist_html": {
@@ -209,8 +209,8 @@
    "answered_without_tool": 2,
    "run_token_cap": 19
   },
-  "ucp_capped_token_share": 0.282,
-  "ucp_over100k_runs": 182
+  "ucp_capped_token_share": 0.287,
+  "ucp_over100k_runs": 183
  },
  "gpt-6-luna:flex": {
   "tokens_t1": {

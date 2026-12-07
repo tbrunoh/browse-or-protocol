@@ -1,9 +1,9 @@
 {
- "rows": 4455,
+ "rows": 4456,
  "stores_with_tasks": 300,
  "v2_excluded_runs": {
   "t4": 44,
-  "t3": 391,
+  "t3": 392,
   "t1": 68
  },
  "coverage": {
@@ -60,17 +60,17 @@
    "median_cost": 0.196828
   },
   "claude-haiku-5-5|ucp": {
-   "runs": 997,
+   "runs": 998,
    "answered": 925,
    "blocked": 0,
-   "capped": 48,
+   "capped": 49,
    "errors": 24,
-   "price_runs": 695,
+   "price_runs": 696,
    "correct_v1": 442,
    "correct_v2": 424,
    "v2_gradable": 582,
-   "median_tokens": 27236,
-   "median_cost": 0.002083
+   "median_tokens": 27238.5,
+   "median_cost": 0.002095
   },
   "deepseek-v4.1-flash|ax": {
    "runs": 145,
@@ -180,12 +180,12 @@
  "h5|claude-haiku-5-5|v1": {
   "stores": 168,
   "stores_any": 270,
-  "ratio": 1.633706017058286,
+  "ratio": 1.6512807366062652,
   "ci95": [
-   1.3423036376675563,
-   1.9886299520271675
+   1.3578815192403995,
+   2.00377462472318
   ],
-  "completion_protocol": 0.7310344827586207,
+  "completion_protocol": 0.7293577981651376,
   "completion_browse": 0.7224770642201835,
   "p_one_sided": 1.0,
   "pass": false
