@@ -25,6 +25,7 @@ GRADERS = ("claude-sonnet-5-5", "gpt-5.6-terra")
 def load():
     rows = []
     for line in open("main.jsonl"):
+        line = line.replace("\x00", "")  # a machine restart left null bytes before one record
         try:
             r = json.loads(line)
         except json.JSONDecodeError:

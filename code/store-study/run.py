@@ -21,7 +21,7 @@ import models
 import routes
 import tasks as T
 
-PROJECT = "publications-516201"
+PROJECT = os.environ["GCP_PROJECT"]
 STOP_TOTAL = 205.0      # 80% of the $256 cap
 STOP_OPENAI = 80.0      # 80% of the $100 OpenAI budget
 MAX_STEPS = 12
