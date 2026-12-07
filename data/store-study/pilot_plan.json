@@ -1,0 +1,735 @@
+{
+ "seed": 20261206,
+ "stores": [
+  {
+   "base": "https://wesellkit.co.za/",
+   "rank": 10000000,
+   "tld": "za",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "gemini-4-neon",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "deepseek-v4.1-flash",
+     "route": "ucp",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://www.mpiremusic.co.za/",
+   "rank": 50000000,
+   "tld": "za",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "gemini-4-neon",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "deepseek-v4.1-flash",
+     "route": "ucp",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://africanoils.co.za/",
+   "rank": 1000000,
+   "tld": "za",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://stereo-direct.co.za/",
+   "rank": 50000000,
+   "tld": "za",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://bodyfull.ma/",
+   "rank": 5000000,
+   "tld": "ma",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://account.carina.eg/",
+   "rank": 50000000,
+   "tld": "eg",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://www.visu.camp/",
+   "rank": 5000000,
+   "tld": "camp",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://ashesofashleigh.co.uk/",
+   "rank": 10000000,
+   "tld": "uk",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://www.deviantfabrications.com/",
+   "rank": 50000000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://fon.bet/",
+   "rank": 5000,
+   "tld": "bet",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ax",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "ucp",
+     "repeats": 1
+    },
+    {
+     "model": "gpt-6-luna:flex",
+     "route": "html",
+     "repeats": 1
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "html",
+     "repeats": 1
+    }
+   ]
+  },
+  {
+   "base": "https://discoverpilgrim.com/",
+   "rank": 10000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://shrus.com/",
+   "rank": 50000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://stevemadden.com.mx/",
+   "rank": 100000,
+   "tld": "mx",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://superdry.com.au/",
+   "rank": 500000,
+   "tld": "au",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://www.furnitureworldnw.com/",
+   "rank": 1000000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://www.verinelectrique.fr/",
+   "rank": 5000000,
+   "tld": "fr",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://wormholetattoosupply.com/",
+   "rank": 10000000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://aussiegoods.com.au/",
+   "rank": 50000000,
+   "tld": "au",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://chiikawamarket.jp/",
+   "rank": 5000,
+   "tld": "jp",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://innovist.com/",
+   "rank": 10000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://www.stickitup.xyz/",
+   "rank": 50000,
+   "tld": "xyz",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://wearego.com/",
+   "rank": 100000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://shop.mein-schoener-garten.de/",
+   "rank": 500000,
+   "tld": "de",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://mahindradirectparts.com/",
+   "rank": 1000000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://unionjacks.co.nz/",
+   "rank": 5000000,
+   "tld": "nz",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://www.kryptonitemicrosystems.com/",
+   "rank": 10000000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://motosport.se/",
+   "rank": 50000000,
+   "tld": "se",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://redtape.com/",
+   "rank": 5000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://dawooddesigners.com/",
+   "rank": 10000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  },
+  {
+   "base": "https://bloomchic.com/",
+   "rank": 50000,
+   "tld": "com",
+   "jobs": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ax",
+     "repeats": 3
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "ucp",
+     "repeats": 3
+    }
+   ]
+  }
+ ]
+}

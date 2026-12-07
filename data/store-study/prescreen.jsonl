@@ -1,0 +1,800 @@
+{"base": "https://lilyandfox.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:14:41Z", "catalogue": 250, "theme": "2025-12-31_19:12:36", "page_weight": 4893, "ok": true}
+{"base": "https://www.sazzyhaircollection.com/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:14:41Z", "catalogue": 148, "theme": "Dawn", "page_weight": 2018, "ok": true}
+{"base": "https://totalprepare.ca/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:14:41Z", "catalogue": 170, "theme": "Athens", "page_weight": 3971, "ok": true}
+{"base": "https://rippinlips.net/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:14:41Z", "catalogue": 52, "theme": "Narrative", "page_weight": 1489, "ok": true}
+{"base": "https://shopdh.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:15:03Z", "catalogue": 250, "theme": "Upscale", "page_weight": 3480, "ok": true}
+{"base": "https://www.sengoku-aladdin.com.au/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:14:41Z", "catalogue": 14, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.sengoku-aladdin.com.au/\", waiting until \"load\"\n"}
+{"base": "https://in.hndrd.co/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:14:41Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://in.hndrd.co/\", waiting until \"load\"\n"}
+{"base": "https://msretro.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:15:07Z", "catalogue": 250, "theme": "Spotlight", "page_weight": 34228, "ok": true}
+{"base": "https://12kawkab.co/", "rank": 5000000, "region": "africa", "countries": ["ma", "dz", "tn", "ly", "eg"], "ts": "2026-12-06T10:15:18Z", "catalogue": 3, "theme": "Debut", "page_weight": 1110, "ok": true}
+{"base": "https://souqqydz.com/", "rank": 5000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:15:29Z", "catalogue": 250, "theme": "Electro Theme", "page_weight": 8542, "ok": true}
+{"base": "https://egoscents.net/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:15:33Z", "catalogue": 145, "theme": "Minimog - OS 2.0", "page_weight": 35073, "ok": true}
+{"base": "https://crossstitch.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:15:28Z", "catalogue": 250, "theme": "Debut", "page_weight": 2012, "ok": true}
+{"base": "https://de.polene-paris.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:15:27Z", "catalogue": 250, "theme": "Polene", "page_weight": 2667, "ok": true}
+{"base": "https://shopeasedailyds.co.in/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:15:51Z", "catalogue": 6, "theme": "Dawn", "page_weight": 1754, "ok": true}
+{"base": "https://www.aternya.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:15:42Z", "catalogue": 5, "theme": "Shrine PRO", "page_weight": 620, "ok": true}
+{"base": "https://www.clothkits.co.uk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:15:30Z", "catalogue": 250, "theme": "Enterprise", "page_weight": 8720, "ok": true}
+{"base": "https://www.ademofr.store/", "rank": 10000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:16:04Z", "catalogue": 4, "theme": "Horizon", "page_weight": 1150, "ok": true}
+{"base": "https://account.underneat.in/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:16:35Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://stumped.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:16:08Z", "catalogue": 36, "theme": "Debut", "page_weight": 2532, "ok": true}
+{"base": "https://www.urbanofashion.com/", "rank": 50000, "region": "africa", "countries": ["et", "so"], "ts": "2026-12-06T10:16:05Z", "catalogue": 250, "theme": "Dawn", "page_weight": 16663, "ok": true}
+{"base": "https://www.jockey.in/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:16:40Z", "catalogue": 250, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://trendnailsstore.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:16:35Z", "catalogue": 181, "theme": "Dawn", "page_weight": 6636, "ok": true}
+{"base": "https://agrochemical.eu/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:16:30Z", "catalogue": 91, "theme": "Horizon", "page_weight": 884, "ok": true}
+{"base": "https://eshop.orchidiapharma.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:16:52Z", "catalogue": 30, "theme": "Orchidia Pharma\\r", "page_weight": 3605, "ok": true}
+{"base": "https://www.awardrv.com.au/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:16:30Z", "catalogue": 250, "theme": "Enterprise", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.awardrv.com.au/\", waiting until \"load\"\n"}
+{"base": "https://oxfordcity.tn/", "rank": 500000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T10:16:45Z", "catalogue": 250, "theme": "Minion", "page_weight": 15471, "ok": true}
+{"base": "https://veskae.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:17:11Z", "catalogue": 25, "theme": "Shrine PRO", "page_weight": 736, "ok": true}
+{"base": "https://www.innioasis.com/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:17:13Z", "catalogue": 25, "theme": "Minimog - OS 2.0", "page_weight": 2727, "ok": true}
+{"base": "https://cosmoslayers.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:17:01Z", "catalogue": 250, "theme": "Ignite", "page_weight": 7781, "ok": true}
+{"base": "https://kedley.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:17:32Z", "catalogue": 49, "theme": "Dawn", "page_weight": 2320, "ok": true}
+{"base": "https://www.english-hatter.nl/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:17:07Z", "catalogue": 250, "theme": "Dawn", "page_weight": 6845, "ok": true}
+{"base": "https://www.katandannie.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:17:27Z", "catalogue": 250, "theme": "Studio", "page_weight": 3408, "ok": true}
+{"base": "https://giamicatalogue.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:17:37Z", "catalogue": 18, "theme": "Atelier", "page_weight": 730, "ok": true}
+{"base": "https://blackdogonline.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:17:47Z", "catalogue": 42, "theme": "Focal", "page_weight": 2478, "ok": true}
+{"base": "https://www.nayabjewellery.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:17:53Z", "catalogue": 250, "theme": "Dawn", "page_weight": 8960, "ok": true}
+{"base": "https://www.fropi.store/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:18:20Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://puffit.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:17:40Z", "catalogue": 242, "theme": "Prestige", "page_weight": 8744, "ok": true}
+{"base": "https://globalmarket.promo/", "rank": 50000000, "region": "africa", "countries": ["cm"], "ts": "2026-12-06T10:18:08Z", "catalogue": 140, "theme": "Optimized", "page_weight": 1586, "ok": true}
+{"base": "https://www.naturallife.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:17:25Z", "catalogue": 250, "theme": "Natural Life Theme", "page_weight": 15498, "ok": true}
+{"base": "https://www.aimnsportswear.nl/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:17:40Z", "catalogue": 250, "theme": "Dawn", "page_weight": 2317, "ok": true}
+{"base": "https://www.trailkeepers.store/", "rank": 5000000, "region": "africa", "countries": ["ma", "dz"], "ts": "2026-12-06T10:17:50Z", "catalogue": 250, "theme": "Broadcast", "page_weight": 8469, "ok": true}
+{"base": "https://ma-boucle-doreille.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:18:20Z", "catalogue": 250, "theme": "FullStack", "page_weight": 11093, "ok": true}
+{"base": "https://monespaace.com/", "rank": 50000000, "region": "africa", "countries": ["sn"], "ts": "2026-12-06T10:18:50Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.selectedhomme.in/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:18:27Z", "catalogue": 250, "theme": "Prestige", "page_weight": 2502, "ok": true}
+{"base": "https://www.brakeburn.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:18:34Z", "catalogue": 250, "theme": "Pipeline", "page_weight": 2116, "ok": true}
+{"base": "https://desktronic.co.uk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:18:24Z", "catalogue": 17, "theme": "Horizon", "page_weight": 8384, "ok": true}
+{"base": "https://account.gunmansa.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:19:04Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://www.bulletsounds.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:18:42Z", "catalogue": 250, "theme": "Impact", "page_weight": 18289, "ok": true}
+{"base": "https://in.fastandup.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:18:28Z", "catalogue": 232, "theme": "Dawn", "page_weight": 7307, "ok": true}
+{"base": "https://corsetlifestyle.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:18:51Z", "catalogue": 249, "theme": "ecomify", "page_weight": 3389, "ok": true}
+{"base": "https://www.euromartmall.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:19:05Z", "catalogue": 183, "theme": "Debut", "page_weight": 6242, "ok": true}
+{"base": "https://bestartificial.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:19:17Z", "catalogue": 250, "theme": "Motion", "page_weight": 2556, "ok": true}
+{"base": "https://www.kushals.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:19:07Z", "catalogue": 250, "theme": "Symmetry", "page_weight": 3332, "ok": true}
+{"base": "https://account.babyboss.ma/", "rank": 50000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:19:42Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://ca.halara.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:19:42Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.kitchencenter.cl/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:18:56Z", "catalogue": 250, "theme": "Kitchencentercl-2.0", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.kitchencenter.cl/\", waiting until \"load\"\n"}
+{"base": "https://www.ado-canada.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:19:05Z", "catalogue": 31, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ado-canada.com/\", waiting until \"load\"\n"}
+{"base": "https://espacesproduits.store/", "rank": 50000000, "region": "africa", "countries": ["cg"], "ts": "2026-12-06T10:19:57Z", "ok": false, "why": "robots"}
+{"base": "https://nobomi.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:19:28Z", "catalogue": 5, "theme": "Impact", "page_weight": 3003, "ok": true}
+{"base": "https://atlas-eg.net/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:19:43Z", "catalogue": 250, "theme": "Zdify theme V2", "page_weight": 6553, "ok": true}
+{"base": "https://oceanairperformance.us/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:19:37Z", "catalogue": 67, "theme": "Envy", "page_weight": 796, "ok": true}
+{"base": "https://perfectpurposeclothing.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:19:19Z", "catalogue": 12, "theme": "Dawn", "page_weight": 924, "ok": true}
+{"base": "https://foxairpower.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:19:54Z", "catalogue": 250, "theme": "Zest", "page_weight": 5131, "ok": true}
+{"base": "https://www.peltzshoes.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:19:57Z", "catalogue": 250, "theme": "Cake", "page_weight": 9076, "ok": true}
+{"base": "https://bombaymusk.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:20:03Z", "catalogue": 30, "theme": "Beauty", "page_weight": 1869, "ok": true}
+{"base": "https://www.kicksmachine.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:20:07Z", "catalogue": 250, "theme": "Concept", "page_weight": 7186, "ok": true}
+{"base": "https://www.gxpillows.co.uk/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:20:15Z", "catalogue": 21, "theme": "Impulse", "page_weight": 3914, "ok": true}
+{"base": "https://attracione.com.br/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:19:59Z", "catalogue": 62, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://attracione.com.br/\", waiting until \"load\"\n"}
+{"base": "https://montirex.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:20:31Z", "catalogue": 250, "theme": "Focal", "page_weight": 2660, "ok": true}
+{"base": "https://asia.rosecityworks.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:20:33Z", "catalogue": 33, "theme": "Dawn", "page_weight": 1845, "ok": true}
+{"base": "https://btdesigns.pk/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:20:35Z", "catalogue": 27, "theme": "Horizon", "page_weight": 2325, "ok": true}
+{"base": "https://thesaoutlet.shop/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:20:38Z", "catalogue": 44, "theme": "Savor", "page_weight": 1107, "ok": true}
+{"base": "https://first4figures.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:20:51Z", "catalogue": 250, "theme": "Split", "page_weight": 8737, "ok": true}
+{"base": "https://videoeditorstudio.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:20:57Z", "catalogue": 63, "theme": "Horizon", "page_weight": 2752, "ok": true}
+{"base": "https://autopainthq.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:21:00Z", "catalogue": 250, "theme": "Athens", "page_weight": 7847, "ok": true}
+{"base": "https://darntough.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:20:45Z", "catalogue": 250, "theme": "Impulse", "page_weight": 5290, "ok": true}
+{"base": "https://etchmaker.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:21:23Z", "catalogue": 75, "theme": "Refresh", "page_weight": 2560, "ok": true}
+{"base": "https://wearekiddo.com/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:21:06Z", "catalogue": 129, "theme": "Refresh", "page_weight": 2182, "ok": true}
+{"base": "https://www.honeybunch.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:21:14Z", "catalogue": 250, "theme": "ShowTime", "page_weight": 7815, "ok": true}
+{"base": "https://ipanemaseychelles.com/", "rank": 50000000, "region": "africa", "countries": ["sc"], "ts": "2026-12-06T10:21:21Z", "catalogue": 39, "theme": "Icon", "page_weight": 3915, "ok": true}
+{"base": "https://newcastletilesandadhesives.co.uk/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:21:30Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 1929, "ok": true}
+{"base": "https://odes.ma/", "rank": 5000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:21:42Z", "catalogue": 250, "theme": "Odes Studio", "page_weight": 6705, "ok": true}
+{"base": "https://rejewelry.net/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:21:32Z", "catalogue": 250, "theme": "re:jewelry", "page_weight": 4923, "ok": true}
+{"base": "https://miraggiolife.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:21:36Z", "catalogue": 250, "theme": "Prestige", "page_weight": 5697, "ok": true}
+{"base": "https://maggie-jewelry.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:21:55Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3060, "ok": true}
+{"base": "https://account.waragod.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:22:08Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://kensui.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:22:05Z", "catalogue": 242, "theme": "Debut", "page_weight": 5370, "ok": true}
+{"base": "https://thegiveawayguys.co.uk/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:22:00Z", "catalogue": 102, "theme": "Enterprise", "page_weight": 3474, "ok": true}
+{"base": "https://mysigamysterium.se/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:21:53Z", "catalogue": 58, "theme": "Spotlight", "page_weight": 5031, "ok": true}
+{"base": "https://www.brighton.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:21:41Z", "catalogue": 250, "theme": "CQL Propel", "page_weight": 4170, "ok": true}
+{"base": "https://de.mammotion.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:21:57Z", "catalogue": 89, "theme": "Impact", "page_weight": 6504, "ok": true}
+{"base": "https://spekyafrique.myshopify.com/", "rank": 50000000, "region": "africa", "countries": ["td"], "ts": "2026-12-06T10:22:41Z", "ok": false, "why": "robots"}
+{"base": "https://kraftcover.shop/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:22:09Z", "catalogue": 133, "theme": "Focal", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://kraftcover.shop/\", waiting until \"load\"\n"}
+{"base": "https://www.emmettlondon.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:22:31Z", "catalogue": 250, "theme": "Streamline", "page_weight": 1791, "ok": true}
+{"base": "https://lilabeauty.com.au/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:22:36Z", "catalogue": 250, "theme": "Prestige", "page_weight": 10779, "ok": true}
+{"base": "https://selloumiplants.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:22:34Z", "catalogue": 55, "theme": "Trade", "page_weight": 5232, "ok": true}
+{"base": "https://diecutsmart.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:22:42Z", "catalogue": 250, "theme": "Absquar-Diecutsmart", "page_weight": 6272, "ok": true}
+{"base": "https://eatbreadfruit.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:22:32Z", "catalogue": 86, "theme": "Venue", "page_weight": 2678, "ok": true}
+{"base": "https://shop.plantura.garden/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:22:58Z", "catalogue": 250, "theme": "Plantura Theme 2.0", "page_weight": 8489, "ok": true}
+{"base": "https://milagrosbeauty.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:23:05Z", "catalogue": 125, "theme": "Pebble", "page_weight": 12431, "ok": true}
+{"base": "https://verabradleyoutlet.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:23:02Z", "catalogue": 250, "theme": "X", "page_weight": 2497, "ok": true}
+{"base": "https://esbtinst.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:23:31Z", "catalogue": 188, "theme": "Horizon", "page_weight": 2402, "ok": true}
+{"base": "https://icicleboutique.co.uk/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:23:25Z", "catalogue": 250, "theme": "Debut", "page_weight": 3735, "ok": true}
+{"base": "https://pro35080.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:23:35Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://www.partywinkel.nl/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:23:41Z", "catalogue": 250, "theme": "Syncer", "page_weight": 9048, "ok": true}
+{"base": "https://gerni-ni.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:23:39Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 2477, "ok": true}
+{"base": "https://nefisso.de/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:23:48Z", "catalogue": 16, "theme": "Nefisso Heritage", "page_weight": 6762, "ok": true}
+{"base": "https://chicsew.com/", "rank": 1000000, "region": "africa", "countries": ["za", "dz"], "ts": "2026-12-06T10:23:31Z", "catalogue": 250, "theme": "\u4ea7\u54c1\u9875\u9690\u85cf\u4f18\u60e0\u5238", "page_weight": 11884, "ok": true}
+{"base": "https://www.zuiki.it/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:23:54Z", "catalogue": 250, "theme": "Ella", "page_weight": 42, "ok": true}
+{"base": "https://www.superbranded.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:23:51Z", "catalogue": 118, "theme": "Prestige", "page_weight": 1129, "ok": true}
+{"base": "https://pepco.gr/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:24:14Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://rinadhaka.in/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:24:00Z", "catalogue": 132, "theme": "Minimal", "page_weight": 2105, "ok": true}
+{"base": "https://pepco.hr/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:24:17Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://sutisancha.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:23:46Z", "catalogue": 250, "theme": "Prestige", "page_weight": 28804, "ok": true}
+{"base": "https://account.printster.co.uk/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:24:18Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://www.handrailindustries.com.au/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:24:01Z", "catalogue": 250, "theme": "Debut", "page_weight": 3870, "ok": true}
+{"base": "https://garden-saiyou.jp/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:24:24Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.likeyours.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:24:24Z", "catalogue": 4, "theme": "Horizon", "page_weight": 1279, "ok": true}
+{"base": "https://www.enroulo.fr/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:24:38Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.colchonesatlas.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:24:02Z", "catalogue": 250, "theme": "Empire", "page_weight": 6653, "ok": true}
+{"base": "https://omartfashion.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:24:19Z", "catalogue": 100, "theme": "Horizon", "page_weight": 4436, "ok": true}
+{"base": "https://glammusestudio.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:24:17Z", "catalogue": 6, "theme": "Horizon", "page_weight": 1788, "ok": true}
+{"base": "https://www.nyc-woodwinds.com/", "rank": 10000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T10:24:16Z", "catalogue": 250, "theme": "Dawn", "page_weight": 2772, "ok": true}
+{"base": "https://horologiamx.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:24:44Z", "catalogue": 20, "theme": "Craft", "page_weight": 1724, "ok": true}
+{"base": "https://motifz.com.pk/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:24:20Z", "catalogue": 250, "theme": "Impulse", "page_weight": 1802, "ok": true}
+{"base": "https://storemedic.store/", "rank": 50000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T10:25:07Z", "ok": false, "why": "robots"}
+{"base": "https://norella.co/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:25:08Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://wholesale-city.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:24:52Z", "catalogue": 250, "theme": "Dawn", "page_weight": 11943, "ok": true}
+{"base": "https://www.rihoas.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:24:47Z", "catalogue": 250, "theme": "Symmetry", "page_weight": 6239, "ok": true}
+{"base": "https://bettegh.com/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:24:39Z", "catalogue": 75, "theme": "Refresh", "page_weight": 7185, "ok": true}
+{"base": "https://autosock.jp/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:24:43Z", "catalogue": 44, "theme": "Dawn", "page_weight": 10568, "ok": true}
+{"base": "https://thrivin.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:24:59Z", "catalogue": 250, "theme": "Prestige", "page_weight": 9683, "ok": true}
+{"base": "https://www.urbanmonkey.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:25:08Z", "catalogue": 250, "theme": "Wokiee", "page_weight": 4854, "ok": true}
+{"base": "https://naaptoloffers.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:25:20Z", "catalogue": 250, "theme": "Spotlight", "page_weight": 4066, "ok": true}
+{"base": "https://leighavenue.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:25:16Z", "catalogue": 250, "theme": "Stiletto", "page_weight": 10115, "ok": true}
+{"base": "https://drinkingwater.fitzsci.ie/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:25:15Z", "catalogue": 29, "theme": "Dawn", "page_weight": 2053, "ok": true}
+{"base": "https://www.4amwealth.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:25:37Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://minimalstil.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:25:43Z", "catalogue": 13, "theme": "Shrine PRO", "page_weight": 1672, "ok": true}
+{"base": "https://klokkemods.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:25:41Z", "catalogue": 113, "theme": "Dawn", "page_weight": 4816, "ok": true}
+{"base": "https://botaselmalcreado.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:25:28Z", "catalogue": 250, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://botaselmalcreado.com/\", waiting until \"load\"\n"}
+{"base": "https://blushlingerie.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:25:37Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://blushlingerie.com/\", waiting until \"load\"\n"}
+{"base": "https://labelamrita.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:25:48Z", "catalogue": 250, "theme": "Prestige", "page_weight": 71346, "ok": true}
+{"base": "https://profetecnomaker.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:08Z", "catalogue": 11, "theme": "Dawn", "page_weight": 1535, "ok": true}
+{"base": "https://firefly-outdoorgear.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:26Z", "catalogue": 18, "theme": "Focal", "page_weight": 1103, "ok": true}
+{"base": "https://bakeryfeliz.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:24Z", "catalogue": 58, "theme": "Dawn", "page_weight": 589, "ok": true}
+{"base": "https://mutiny.store/", "rank": 500000, "region": "africa", "countries": ["ma", "dz", "sn", "tn"], "ts": "2026-12-06T10:26:22Z", "catalogue": 216, "theme": "Colors", "page_weight": 8515, "ok": true}
+{"base": "https://www.fireboltt.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:25:45Z", "catalogue": 250, "theme": "Motion", "page_weight": 3803, "ok": true}
+{"base": "https://account.wildpearlco.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:52Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://www.satonic-autoparts.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:26:30Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://rootsandwingsorganic.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:52Z", "catalogue": 90, "theme": "Symmetry", "page_weight": 3263, "ok": true}
+{"base": "https://account.avigailatelyah.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:26:52Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://bigskyinnovations.com.au/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:26:38Z", "catalogue": 59, "theme": "Uneox", "page_weight": 3169, "ok": true}
+{"base": "https://www.albertonfishing.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:26:45Z", "catalogue": 250, "theme": "Simple", "page_weight": 3770, "ok": true}
+{"base": "https://www.disturbia.us/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:26:25Z", "catalogue": 250, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.disturbia.us/\", waiting until \"load\"\n"}
+{"base": "https://arknor.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:27:13Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://ebrandshop.cuckoo.com.my/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:26:56Z", "catalogue": 94, "theme": "Hyper", "page_weight": 6504, "ok": true}
+{"base": "https://www.growz.cl/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:27:00Z", "catalogue": 218, "theme": "Dawn", "page_weight": 6556, "ok": true}
+{"base": "https://wellgenix.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:27:06Z", "catalogue": 62, "theme": "Ella", "page_weight": 2633, "ok": true}
+{"base": "https://www.houseofmoss.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:27:06Z", "catalogue": 134, "theme": "Sleek", "page_weight": 2414, "ok": true}
+{"base": "https://thehalara.au/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:27:28Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://teslatotodemo.info/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:27:42Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://newenergyacademy.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:27:18Z", "catalogue": 40, "theme": "Dawn", "page_weight": 1118, "ok": true}
+{"base": "https://cruzeculture.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:27:43Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://zuhne.sg/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:27:03Z", "catalogue": 121, "theme": "Atlantic", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://zuhne.sg/\", waiting until \"load\"\n"}
+{"base": "https://thewoobles.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:27:41Z", "catalogue": 250, "theme": "Woobles", "page_weight": 61, "ok": true}
+{"base": "https://zkraze.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:27:55Z", "catalogue": 81, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://noveltysweets.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:27:32Z", "catalogue": 145, "theme": "Warehouse", "page_weight": 4410, "ok": true}
+{"base": "https://dieselmega.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:28:00Z", "catalogue": 250, "theme": "Minion", "page_weight": 4360, "ok": true}
+{"base": "https://kochelya.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:27:54Z", "catalogue": 173, "theme": "Kalles", "page_weight": 4932, "ok": true}
+{"base": "https://cuoieriashop.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:27:43Z", "catalogue": 250, "theme": "Electro", "page_weight": 5759, "ok": true}
+{"base": "https://zennequine.com.au/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:28:11Z", "catalogue": 248, "theme": "Ride", "page_weight": 3260, "ok": true}
+{"base": "https://laqtatidz.online/", "rank": 50000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:28:26Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://byerschoice.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:27:45Z", "catalogue": 250, "theme": "Expanse", "page_weight": 5797, "ok": true}
+{"base": "https://www.dilemmecouture.it/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:28:18Z", "catalogue": 117, "theme": "Atelier", "page_weight": 2891, "ok": true}
+{"base": "https://nailclosethk.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:28:21Z", "catalogue": 246, "theme": "Dawn", "page_weight": 10755, "ok": true}
+{"base": "https://queenofsteel.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:28:34Z", "catalogue": 250, "theme": "Debut", "page_weight": 2160, "ok": true}
+{"base": "https://shop.de.alivecor.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:28:31Z", "catalogue": 4, "theme": "Nov campaign 2026", "page_weight": 3128, "ok": true}
+{"base": "https://mybacs.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:28:16Z", "catalogue": 250, "theme": "Dawn", "page_weight": 116, "ok": true}
+{"base": "https://www.mysleepwell.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:28:12Z", "catalogue": 97, "theme": "Horizon", "page_weight": 7049, "ok": true}
+{"base": "https://www.virelita.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:28:58Z", "catalogue": 49, "theme": "Dawn", "page_weight": 1147, "ok": true}
+{"base": "https://nishatlinenfps.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:28:48Z", "catalogue": 250, "theme": "Kalles", "page_weight": 1756, "ok": true}
+{"base": "https://www.blink.com.kw/", "rank": 500000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:28:45Z", "catalogue": 250, "theme": "Electro Theme", "page_weight": 3487, "ok": true}
+{"base": "https://www.poraodosquadros.com.br/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:28:55Z", "catalogue": 250, "theme": "Porao dos Quadros", "page_weight": 8829, "ok": true}
+{"base": "https://www.schwabenmeats.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:29:12Z", "catalogue": 250, "theme": "Expanse", "page_weight": 1794, "ok": true}
+{"base": "https://ownitbyinesrocha.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:28:58Z", "catalogue": 37, "theme": "Ritual", "page_weight": 1554, "ok": true}
+{"base": "https://www.mise-au-green.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:29:06Z", "catalogue": 250, "theme": "Starter Colorz", "page_weight": 5619, "ok": true}
+{"base": "https://www.indiluck.in/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:29:27Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://tethrd.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:28:57Z", "catalogue": 111, "theme": "Focal", "page_weight": 6549, "ok": true}
+{"base": "https://account.tsonga.com/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:29:37Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://limitededx.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:29:29Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3519, "ok": true}
+{"base": "https://www.lamelle.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:29:26Z", "catalogue": 72, "theme": "Dawn", "page_weight": 1227, "ok": true}
+{"base": "https://perishedplushies.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:29:10Z", "catalogue": 121, "theme": "Origin", "page_weight": 1702, "ok": true}
+{"base": "https://valhyr.com/", "rank": 1000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:29:32Z", "catalogue": 250, "theme": "Shopify Theme Lab", "page_weight": 3998, "ok": true}
+{"base": "https://www.farmaciadibettolle.it/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:29:29Z", "catalogue": 250, "theme": "Hyper", "page_weight": 9545, "ok": true}
+{"base": "https://steppinggreen.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:29:48Z", "catalogue": 250, "theme": "Horizon", "page_weight": 2547, "ok": true}
+{"base": "https://vinodcookware.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:29:39Z", "catalogue": 173, "theme": "Dawn", "page_weight": 9388, "ok": true}
+{"base": "https://www.sheepskinslipperssa.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:29:46Z", "catalogue": 84, "theme": "Dawn", "page_weight": 9107, "ok": true}
+{"base": "https://cheesegarden.jp/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:29:38Z", "catalogue": 110, "theme": "Expanse", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cheesegarden.jp/\", waiting until \"load\"\n"}
+{"base": "https://ruarkcollection.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:30:02Z", "catalogue": 166, "theme": "Icon", "page_weight": 2715, "ok": true}
+{"base": "https://theartisancakery.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:30:13Z", "catalogue": 29, "theme": "Crave", "page_weight": 1394, "ok": true}
+{"base": "https://ami-de-compagnie.fr/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:29:55Z", "catalogue": 63, "theme": "FullStack", "page_weight": 4258, "ok": true}
+{"base": "https://frostbuddy.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:30:13Z", "catalogue": 250, "theme": "Horizon", "page_weight": 4582, "ok": true}
+{"base": "https://rawrfoodforcats.com.au/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:30:33Z", "catalogue": 8, "theme": "Kalles", "page_weight": 1927, "ok": true}
+{"base": "https://bunthat.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:30:37Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.ibags.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:30:17Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 2820, "ok": true}
+{"base": "https://kmact.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:30:32Z", "catalogue": 199, "theme": "Warehouse", "page_weight": 3151, "ok": true}
+{"base": "https://botanicgardensshop.sg/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:30:26Z", "catalogue": 241, "theme": "Studio", "page_weight": 4415, "ok": true}
+{"base": "https://sporastore.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:30:51Z", "catalogue": 175, "theme": "Publisher", "page_weight": 1168, "ok": true}
+{"base": "https://itiphandles.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:30:54Z", "catalogue": 11, "theme": "Refresh", "page_weight": 2850, "ok": true}
+{"base": "https://www.stickereuphoria.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:30:47Z", "catalogue": 14, "theme": "Dawn", "page_weight": 1174, "ok": true}
+{"base": "https://most-wanted.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:30:42Z", "catalogue": 250, "theme": "Prestige", "page_weight": 5260, "ok": true}
+{"base": "https://lucimora.com/", "rank": 500000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:30:45Z", "catalogue": 186, "theme": "Refresh", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://lucimora.com/\", waiting until \"load\"\n"}
+{"base": "https://www.thesoapery.co.uk/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:31:13Z", "catalogue": 250, "theme": "Stockholm", "page_weight": 9462, "ok": true}
+{"base": "https://itsmine.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:31:10Z", "catalogue": 79, "theme": "Rise", "page_weight": 2681, "ok": true}
+{"base": "https://poedagarparis.com/", "rank": 1000000, "region": "africa", "countries": ["za", "ng"], "ts": "2026-12-06T10:30:58Z", "catalogue": 34, "theme": "Tinker", "page_weight": 2116, "ok": true}
+{"base": "https://theboldbaker.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:31:11Z", "catalogue": 49, "theme": "Blockshop", "page_weight": 2259, "ok": true}
+{"base": "https://www.afibel.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:31:50Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://mccaskillandcompany.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:31:41Z", "catalogue": 250, "theme": "Symmetry", "page_weight": 2451, "ok": true}
+{"base": "https://damsonmadder.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:31:41Z", "catalogue": 250, "theme": "Context", "page_weight": 1297, "ok": true}
+{"base": "https://tapeteexclusive.com.br/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:31:24Z", "catalogue": 250, "theme": "Clean Store Auto Parts", "page_weight": 5709, "ok": true}
+{"base": "https://us.boden.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:31:38Z", "catalogue": 250, "theme": "fuse2.0", "page_weight": 4516, "ok": true}
+{"base": "https://birdies.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:31:48Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://www.drip-zone.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:32:08Z", "catalogue": 50, "theme": "Horizon", "page_weight": 7333, "ok": true}
+{"base": "https://buffelhoring.com/", "rank": 1000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:32:02Z", "catalogue": 62, "theme": "Debut", "page_weight": 1291, "ok": true}
+{"base": "https://securitysuperstore.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:31:56Z", "catalogue": 250, "theme": "Debut", "page_weight": 1190, "ok": true}
+{"base": "https://www.namika.it/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:32:05Z", "catalogue": 65, "theme": "Dawn", "page_weight": 4643, "ok": true}
+{"base": "https://derimod.com.tr/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:32:19Z", "catalogue": 250, "theme": "Holly Palm Theme", "page_weight": 326, "ok": true}
+{"base": "https://zelesta.de/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:32:22Z", "catalogue": 250, "theme": "Dawn", "page_weight": 14949, "ok": true}
+{"base": "https://www.laurageller.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:32:08Z", "catalogue": 248, "theme": "Dawn", "page_weight": 6399, "ok": true}
+{"base": "https://motorize-australia.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:32:08Z", "catalogue": 250, "theme": "Avenue", "page_weight": 3897, "ok": true}
+{"base": "https://rozfromfrasier.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:32:41Z", "catalogue": 4, "theme": "EYEZY STARTER", "page_weight": 467, "ok": true}
+{"base": "https://atlantavinylstore.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:32:45Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 6965, "ok": true}
+{"base": "https://moroccanpaintings.com/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:32:50Z", "catalogue": 250, "theme": "Studio", "page_weight": 2416, "ok": true}
+{"base": "https://tubowoman.com/", "rank": 5000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T10:32:19Z", "catalogue": 53, "theme": "Symmetry", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://tubowoman.com/\", waiting until \"load\"\n"}
+{"base": "https://www.cleaneryonline.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:32:51Z", "catalogue": 63, "theme": "Dawn", "page_weight": 1767, "ok": true}
+{"base": "https://usecheeky.com/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:32:51Z", "catalogue": 67, "theme": "Dawn", "page_weight": 2414, "ok": true}
+{"base": "https://nin9clothing.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:33:01Z", "catalogue": 44, "theme": "Dawn", "page_weight": 5101, "ok": true}
+{"base": "https://novireza.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:33:10Z", "catalogue": 12, "theme": "Shrine PRO", "page_weight": 2189, "ok": true}
+{"base": "https://www.energyeco.com.au/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:33:11Z", "catalogue": 250, "theme": "Dawn", "page_weight": 6207, "ok": true}
+{"base": "https://shopnaw.shop/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:33:25Z", "catalogue": 34, "theme": "Craft", "page_weight": 7597, "ok": true}
+{"base": "https://modebeads.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:33:07Z", "catalogue": 17, "theme": "Combine", "page_weight": 5003, "ok": true}
+{"base": "https://knotheory.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:33:16Z", "catalogue": 250, "theme": "Prestige", "page_weight": 9860, "ok": true}
+{"base": "https://www.groveandgrotto.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:33:22Z", "catalogue": 250, "theme": "Refresh", "page_weight": 4455, "ok": true}
+{"base": "https://valenciapakistan.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:33:31Z", "catalogue": 136, "theme": "Dawn", "page_weight": 4774, "ok": true}
+{"base": "https://www.roushperformance.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:33:17Z", "catalogue": 176, "theme": "Flow", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.roushperformance.com/\", waiting until \"load\"\n"}
+{"base": "https://books.rojgarwithankit.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:33:45Z", "catalogue": 170, "theme": "Shirley Shopify Theme", "page_weight": 4697, "ok": true}
+{"base": "https://fat-rabbit.ca/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:34:11Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://blossomblush.com.na/", "rank": 10000000, "region": "africa", "countries": ["na"], "ts": "2026-12-06T10:33:54Z", "catalogue": 215, "theme": "Dawn", "page_weight": 2339, "ok": true}
+{"base": "https://hedar-ap.shop/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:34:17Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://quartzcomponents.com/", "rank": 50000, "region": "africa", "countries": ["ng", "eg"], "ts": "2026-12-06T10:33:34Z", "catalogue": 250, "theme": "Ella", "page_weight": 10031, "ok": true}
+{"base": "https://www.boujee.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:33:48Z", "catalogue": 250, "theme": "Dawn", "page_weight": 12730, "ok": true}
+{"base": "https://americantourister.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:33:45Z", "catalogue": 250, "theme": "Palo Alto", "page_weight": 2383, "ok": true}
+{"base": "https://padrecca.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:34:17Z", "catalogue": 55, "theme": "Elixir", "page_weight": 779, "ok": true}
+{"base": "https://byocoredz.com/", "rank": 10000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:34:19Z", "catalogue": 8, "theme": "Shrine", "page_weight": 4121, "ok": true}
+{"base": "https://quedetalleonline.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:34:27Z", "catalogue": 4, "theme": "Horizon", "page_weight": 1286, "ok": true}
+{"base": "https://bookmartme.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:34:19Z", "catalogue": 250, "theme": "Empire", "page_weight": 27727, "ok": true}
+{"base": "https://gamra.ma/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:34:20Z", "catalogue": 10, "theme": "Dawn", "page_weight": 2989, "ok": true}
+{"base": "https://velocityactivewear.com.au/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:34:09Z", "catalogue": 237, "theme": "Symmetry", "page_weight": 2042, "ok": true}
+{"base": "https://www.antojadx.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:34:48Z", "catalogue": 9, "theme": "Custom Ecom With Michael", "page_weight": 5, "ok": true}
+{"base": "https://saratogaoliveoil.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:34:20Z", "catalogue": 250, "theme": "Saratoga Olive Oil Theme", "page_weight": 4283, "ok": true}
+{"base": "https://www.pavementmaterials.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:34:43Z", "catalogue": 250, "theme": "Petson", "page_weight": 8887, "ok": true}
+{"base": "https://planetorthopedic.fr/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:34:51Z", "catalogue": 250, "theme": "Finalli Buy", "page_weight": 5961, "ok": true}
+{"base": "https://cheesemongersshop.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:34:56Z", "catalogue": 129, "theme": "Impulse", "page_weight": 4160, "ok": true}
+{"base": "https://try-forge.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:34:48Z", "catalogue": 173, "theme": "Colorblock", "page_weight": 60, "ok": true}
+{"base": "https://levi.in/", "rank": 5000, "region": "other", "ts": "2026-12-06T10:34:54Z", "catalogue": 250, "theme": "Dawn", "page_weight": 11171, "ok": true}
+{"base": "https://www.triveniworld.com/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:34:30Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.triveniworld.com/\", waiting until \"load\"\n"}
+{"base": "https://anagencare.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:35:09Z", "catalogue": 6, "theme": "ROA", "page_weight": 2953, "ok": true}
+{"base": "https://oyela.in/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:35:10Z", "catalogue": 250, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://www.norev.com/", "rank": 500000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:35:14Z", "catalogue": 250, "theme": "Broadcast", "page_weight": 10, "ok": true}
+{"base": "https://shop.kpg.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:35:16Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 6262, "ok": true}
+{"base": "https://www.thesilveressence.in/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:35:14Z", "catalogue": 127, "theme": "Dawn", "page_weight": 5115, "ok": true}
+{"base": "https://nadine.shop/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:35:26Z", "catalogue": 250, "theme": "Concept", "page_weight": 1975, "ok": true}
+{"base": "https://www.nilkamalfurniture.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:35:25Z", "catalogue": 250, "theme": "Turbo", "page_weight": 10179, "ok": true}
+{"base": "https://stylebeautystore.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:35:28Z", "catalogue": 250, "theme": "Kalles", "page_weight": 4891, "ok": true}
+{"base": "https://shop.autoboutiquesa.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:35:23Z", "catalogue": 250, "theme": "Victory", "page_weight": 5290, "ok": true}
+{"base": "https://www.lemondedubain.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:35:40Z", "catalogue": 250, "theme": "Expanse", "page_weight": 9581, "ok": true}
+{"base": "https://1800cpap.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:35:37Z", "catalogue": 250, "theme": "Dawn", "page_weight": 7636, "ok": true}
+{"base": "https://effectstore.store/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:35:37Z", "catalogue": 29, "theme": "Tinker", "page_weight": 6139, "ok": true}
+{"base": "https://www.crmjewelers.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:35:47Z", "catalogue": 250, "theme": "Ella", "page_weight": 2075, "ok": true}
+{"base": "https://www.healthcompany.co/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:35:52Z", "catalogue": 250, "theme": "Ecomus", "page_weight": 2137, "ok": true}
+{"base": "https://weingut-lamberth.de/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:36:00Z", "catalogue": 58, "theme": "Sahara", "page_weight": 5218, "ok": true}
+{"base": "https://www.elitewear101.com/", "rank": 5000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:36:00Z", "catalogue": 27, "theme": "Horizon", "page_weight": 788, "ok": true}
+{"base": "https://it.costumalia.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:36:11Z", "catalogue": 250, "theme": "Dawn", "page_weight": 16655, "ok": true}
+{"base": "https://platformx.vn/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:36:34Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://dawnstore.fr/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:36:24Z", "catalogue": 250, "theme": "Concept", "page_weight": 4554, "ok": true}
+{"base": "https://adtrstore.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:36:10Z", "catalogue": 59, "theme": "Impulse", "page_weight": 2540, "ok": true}
+{"base": "https://velveticashop.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:36:13Z", "catalogue": 250, "theme": "Venture", "page_weight": 25969, "ok": true}
+{"base": "https://homeutensils.com.sa/", "rank": 1000000, "region": "africa", "countries": ["eg", "dz"], "ts": "2026-12-06T10:35:55Z", "catalogue": 250, "theme": "EcomArab", "page_weight": 24510, "ok": true}
+{"base": "https://jeansdivino.cl/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:36:26Z", "catalogue": 233, "theme": "Impact", "page_weight": 4665, "ok": true}
+{"base": "https://ubvidt-kq.myshopify.com/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:36:55Z", "catalogue": 16, "theme": "Horizon", "page_weight": 1668, "ok": true}
+{"base": "https://aurexbangladesh.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:36:54Z", "catalogue": 3, "theme": "Minimog - OS 2.0", "page_weight": 1746, "ok": true}
+{"base": "https://www.esprit.com.co/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:37:01Z", "catalogue": 250, "theme": "Horizon", "page_weight": 5960, "ok": true}
+{"base": "https://klamer-home.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:36:43Z", "catalogue": 250, "theme": "Nomos", "page_weight": 4312, "ok": true}
+{"base": "https://stringers-lytham.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:37:23Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://cr.epaenlinea.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:37:16Z", "catalogue": 250, "theme": "Hyper", "page_weight": 10223, "ok": true}
+{"base": "https://posterfolio.de/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:37:19Z", "catalogue": 191, "theme": "Impulse", "page_weight": 10993, "ok": true}
+{"base": "https://www.drinklings.coffee/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:37:18Z", "catalogue": 112, "theme": "Impulse", "page_weight": 2886, "ok": true}
+{"base": "https://mm2store.com/", "rank": 1000000, "region": "africa", "countries": ["ma", "za"], "ts": "2026-12-06T10:37:23Z", "catalogue": 250, "theme": "Impact", "page_weight": 3759, "ok": true}
+{"base": "https://lepandorine.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:37:11Z", "catalogue": 227, "theme": "Symmetry", "page_weight": 8369, "ok": true}
+{"base": "https://www.yazamedicalwear.com/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:37:29Z", "catalogue": 26, "theme": "Savor", "page_weight": 3971, "ok": true}
+{"base": "https://www.littleyarncroft.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:37:42Z", "catalogue": 149, "theme": "Origin", "page_weight": 1815, "ok": true}
+{"base": "https://www.beltabelt.co/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:37:42Z", "catalogue": 210, "theme": "Refresh", "page_weight": 4362, "ok": true}
+{"base": "https://kosmetologerita.lt/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:37:53Z", "catalogue": 250, "theme": "Debut", "page_weight": 2191, "ok": true}
+{"base": "https://www.ruminae.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:37:43Z", "catalogue": 4, "theme": "Impact", "page_weight": 16957, "ok": true}
+{"base": "https://stellenbosch.consolshop.co.za/", "rank": 1000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:37:41Z", "catalogue": 250, "theme": "Empire", "page_weight": 7353, "ok": true}
+{"base": "https://www.gharsoaps.shop/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:37:45Z", "catalogue": 99, "theme": "Impulse", "page_weight": 7396, "ok": true}
+{"base": "https://elwarcha.shop/", "rank": 50000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:38:12Z", "catalogue": 4, "theme": "Dawn", "page_weight": 1465, "ok": true}
+{"base": "https://teallinestudio.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:38:09Z", "catalogue": 10, "theme": "Horizon", "page_weight": 1334, "ok": true}
+{"base": "https://www.legoodbiscuit.fr/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:38:06Z", "catalogue": 99, "theme": "Vegist", "page_weight": 6192, "ok": true}
+{"base": "https://newsarca.in/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:38:34Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://mehnaz.com.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:38:29Z", "catalogue": 250, "theme": "Ella", "page_weight": 6307, "ok": true}
+{"base": "https://www.myteadrop.com/", "rank": 5000000, "region": "africa", "countries": ["ng", "ke", "za"], "ts": "2026-12-06T10:38:03Z", "catalogue": 96, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.myteadrop.com/\", waiting until \"load\"\n"}
+{"base": "https://apothybeauty.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:38:11Z", "catalogue": 8, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://apothybeauty.com/\", waiting until \"load\"\n"}
+{"base": "https://lumetrax0.myshopify.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:38:49Z", "catalogue": 192, "theme": "Concept", "page_weight": 6519, "ok": true}
+{"base": "https://www.sheike.com.au/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:38:35Z", "catalogue": 250, "theme": "SHEIKE", "page_weight": 10845, "ok": true}
+{"base": "https://scentsual.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:38:51Z", "catalogue": 104, "theme": "Horizon", "page_weight": 5886, "ok": true}
+{"base": "https://dufresne.ca/", "rank": 500000, "region": "africa", "countries": ["sd"], "ts": "2026-12-06T10:38:56Z", "catalogue": 250, "theme": "Recliner", "page_weight": 3441, "ok": true}
+{"base": "https://mismo.com.au/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:38:31Z", "catalogue": 83, "theme": "Tinker", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://mismo.com.au/\", waiting until \"load\"\n"}
+{"base": "https://baanceladon.store/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:39:20Z", "catalogue": 71, "theme": "Dawn", "page_weight": 2009, "ok": true}
+{"base": "https://denzournutrition.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:39:16Z", "catalogue": 82, "theme": "Kalles", "page_weight": 5276, "ok": true}
+{"base": "https://www.bostonscally.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:39:05Z", "catalogue": 250, "theme": "Master", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bostonscally.com/\", waiting until \"load\"\n"}
+{"base": "https://encajeslabella.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:39:32Z", "catalogue": 95, "theme": "Horizon", "page_weight": 1153, "ok": true}
+{"base": "https://thesupertoys.in/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:39:43Z", "catalogue": 250, "theme": "Toyo", "page_weight": 2846, "ok": true}
+{"base": "https://limonada.cl/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:39:32Z", "catalogue": 250, "theme": "Dawn", "page_weight": 9133, "ok": true}
+{"base": "https://www.lazare.rs/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:39:34Z", "catalogue": 245, "theme": "Lazare", "page_weight": 4924, "ok": true}
+{"base": "https://shop.elitefishin.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:39:53Z", "catalogue": 250, "theme": "Elite Fishin", "page_weight": 7131, "ok": true}
+{"base": "https://www.conceptr.nl/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:39:54Z", "catalogue": 250, "theme": "Impulse", "page_weight": 2575, "ok": true}
+{"base": "https://shopsouthdowngarage.ca/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:40:02Z", "catalogue": 250, "theme": "Refresh", "page_weight": 11955, "ok": true}
+{"base": "https://navoastore.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:40:31Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.rafacollection.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:40:00Z", "catalogue": 250, "theme": "Impulse", "page_weight": 2175, "ok": true}
+{"base": "https://bagallery.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:39:55Z", "catalogue": 250, "theme": "Kalles", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bagallery.com/\", waiting until \"load\"\n"}
+{"base": "https://crownhookah.com.au/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:40:08Z", "catalogue": 107, "theme": "Ella", "page_weight": 4520, "ok": true}
+{"base": "https://shareswiss.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:40:26Z", "catalogue": 11, "theme": "Minimog - OS 2.0", "page_weight": 3678, "ok": true}
+{"base": "https://yaya.eu/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:40:31Z", "catalogue": 250, "theme": "Prestige", "page_weight": 2549, "ok": true}
+{"base": "https://shopecs.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:40:18Z", "catalogue": 250, "theme": "Hive Metrics", "page_weight": 6065, "ok": true}
+{"base": "https://www.mastergrocers.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:40:32Z", "catalogue": 250, "theme": "Empire", "page_weight": 5914, "ok": true}
+{"base": "https://mobexpert.ro/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:40:44Z", "catalogue": 250, "theme": "Mobexpert Live", "page_weight": 10412, "ok": true}
+{"base": "https://copaci.com/", "rank": 5000000, "region": "africa", "countries": ["ci"], "ts": "2026-12-06T10:40:56Z", "catalogue": 250, "theme": "Prestige", "page_weight": 2836, "ok": true}
+{"base": "https://theoodie.co.uk/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:40:45Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3778, "ok": true}
+{"base": "https://www.rustorange.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:40:50Z", "catalogue": 250, "theme": "Prestige", "page_weight": 11442, "ok": true}
+{"base": "https://munwa.fr/", "rank": 500000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:40:56Z", "catalogue": 250, "theme": "Horizon", "page_weight": 8954, "ok": true}
+{"base": "https://ismotorsport.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:41:20Z", "catalogue": 250, "theme": "Charge", "page_weight": 3244, "ok": true}
+{"base": "https://gelwithus.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:41:15Z", "catalogue": 128, "theme": "Horizon", "page_weight": 3361, "ok": true}
+{"base": "https://www.superstreusel.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:41:00Z", "catalogue": 250, "theme": "Eurus", "page_weight": 7806, "ok": true}
+{"base": "https://allpowersukraine.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:41:29Z", "catalogue": 139, "theme": "Impact", "page_weight": 5860, "ok": true}
+{"base": "https://jaseuskin.com/", "rank": 50000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:41:35Z", "catalogue": 8, "theme": "Refresh", "page_weight": 1571, "ok": true}
+{"base": "https://www.eatlegendary.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:41:40Z", "catalogue": 37, "theme": "Impulse", "page_weight": 4921, "ok": true}
+{"base": "https://account.waterdropfilter.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:42:01Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://endurancesolarlights.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:42:06Z", "ok": false, "why": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1000)>"}
+{"base": "https://www.thebikerstore.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:41:51Z", "catalogue": 250, "theme": "Supply", "page_weight": 1755, "ok": true}
+{"base": "https://www.oppostore.it/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:42:10Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.justlilthings.in/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:41:28Z", "catalogue": 250, "theme": "Focal", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.justlilthings.in/\", waiting until \"load\"\n"}
+{"base": "https://www.fabini.cz/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:42:07Z", "catalogue": 250, "theme": "Tinker", "page_weight": 5052, "ok": true}
+{"base": "https://phitku.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:41:36Z", "catalogue": 7, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://phitku.com/\", waiting until \"load\"\n"}
+{"base": "https://jjerome87.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:42:12Z", "catalogue": 14, "theme": "Dawn", "page_weight": 1744, "ok": true}
+{"base": "https://tableartsa.com/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:41:39Z", "catalogue": 70, "theme": "Horizon", "page_weight": 3679, "ok": true}
+{"base": "https://www.insulationuk.co.uk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:42:32Z", "catalogue": 250, "theme": "Enterprise", "page_weight": 8326, "ok": true}
+{"base": "https://www.easy-clothes.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:42:06Z", "catalogue": 250, "theme": "Easy Clothes", "page_weight": 3915, "ok": true}
+{"base": "https://vallisvaseha.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:42:16Z", "catalogue": 250, "theme": "Taste", "page_weight": 13091, "ok": true}
+{"base": "https://trindiva.com/", "rank": 500000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:42:36Z", "catalogue": 50, "theme": "Combine", "page_weight": 5358, "ok": true}
+{"base": "https://getsmileplus.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:42:56Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.lucirajewelry.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:43:01Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.tryblackoutwater.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:42:54Z", "catalogue": 8, "theme": "Dawn", "page_weight": 2853, "ok": true}
+{"base": "https://www.catholiccompany.com/", "rank": 500000, "region": "africa", "countries": ["ke", "ug", "gh", "ng", "za"], "ts": "2026-12-06T10:42:33Z", "catalogue": 250, "theme": "Impact", "page_weight": 6950, "ok": true}
+{"base": "https://cubanas-shoes.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:42:48Z", "catalogue": 250, "theme": "Ritual", "page_weight": 2851, "ok": true}
+{"base": "https://bucatini.la/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:43:00Z", "catalogue": 250, "theme": "Dawn", "page_weight": 1110, "ok": true}
+{"base": "https://bigcrafters.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:42:34Z", "catalogue": 250, "theme": "Bigcrafters", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bigcrafters.com/\", waiting until \"load\"\n"}
+{"base": "https://www.libas.in/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:43:17Z", "catalogue": 250, "theme": "Impulse", "page_weight": 13157, "ok": true}
+{"base": "https://www.kellerheartt.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:43:07Z", "catalogue": 250, "theme": "Empire", "page_weight": 7418, "ok": true}
+{"base": "https://uspoloassn.in/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:43:21Z", "catalogue": 250, "theme": "Testament", "page_weight": 4963, "ok": true}
+{"base": "https://inflationwear.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:43:15Z", "catalogue": 250, "theme": "Release", "page_weight": 9482, "ok": true}
+{"base": "https://only-games.co/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:43:33Z", "catalogue": 250, "theme": "Empire", "page_weight": 17100, "ok": true}
+{"base": "https://pepco.cz/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:44:09Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://parkeofficial.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:43:31Z", "catalogue": 250, "theme": "Dawn", "page_weight": 2675, "ok": true}
+{"base": "https://homedeals.mu/", "rank": 50000000, "region": "africa", "countries": ["mu"], "ts": "2026-12-06T10:44:01Z", "catalogue": 250, "theme": "Refresh", "page_weight": 4156, "ok": true}
+{"base": "https://886.royalmint.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:44:01Z", "catalogue": 250, "theme": "Impulse", "page_weight": 62, "ok": true}
+{"base": "https://hidrabene.com.br/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:44:01Z", "catalogue": 96, "theme": "Dahuer Shakers Theme", "page_weight": 9370, "ok": true}
+{"base": "https://www.buckscountyfolkmusic.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:44:20Z", "catalogue": 250, "theme": "Refresh", "page_weight": 1361, "ok": true}
+{"base": "https://o-sap.com/", "rank": 5000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:44:29Z", "catalogue": 29, "theme": "Dawn", "page_weight": 11875, "ok": true}
+{"base": "https://ethoscarcare.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:44:12Z", "catalogue": 131, "theme": "Focal", "page_weight": 5422, "ok": true}
+{"base": "https://solarwarehousesa.com/", "rank": 500000, "region": "africa", "countries": ["zw", "za"], "ts": "2026-12-06T10:44:25Z", "catalogue": 223, "theme": "Supply", "page_weight": 7257, "ok": true}
+{"base": "https://tndeals.shop/", "rank": 5000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T10:44:44Z", "catalogue": 154, "ok": false, "why": "redirects to https://www.tndeals.shop/"}
+{"base": "https://unze.com.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:44:20Z", "catalogue": 250, "theme": "Boost", "page_weight": 2097, "ok": true}
+{"base": "https://drmartens.cl/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:44:41Z", "catalogue": 105, "theme": "Horizon", "page_weight": 3619, "ok": true}
+{"base": "https://zeim.online/", "rank": 10000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:44:48Z", "catalogue": 6, "theme": "Horizon", "page_weight": 802, "ok": true}
+{"base": "https://hu-ha.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:44:46Z", "catalogue": 191, "theme": "Dawn", "page_weight": 3131, "ok": true}
+{"base": "https://vintageking.com/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:45:00Z", "catalogue": 250, "theme": "Vintage King - Horizon", "page_weight": 7929, "ok": true}
+{"base": "https://truealibi.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:09Z", "catalogue": 5, "theme": "Shrine PRO", "page_weight": 2958, "ok": true}
+{"base": "https://www.tiktakus.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:29Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.mackenzieltd.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:45:03Z", "catalogue": 250, "theme": "Mackenzie", "page_weight": 6083, "ok": true}
+{"base": "https://merinoprotect.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:16Z", "catalogue": 89, "theme": "Impulse", "page_weight": 61, "ok": true}
+{"base": "https://doublechickenplease.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:13Z", "catalogue": 20, "theme": "Alchemy", "page_weight": 1039, "ok": true}
+{"base": "https://www.impulzo.cl/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:44:46Z", "catalogue": 250, "theme": "ROA", "page_weight": 30065, "ok": true}
+{"base": "https://cartimium.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:31Z", "catalogue": 6, "theme": "Tinker", "page_weight": 2051, "ok": true}
+{"base": "https://www.carawayhome.com/", "rank": 500000, "region": "africa", "countries": ["za", "ng"], "ts": "2026-12-06T10:45:56Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.exportleftovers.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:45:09Z", "catalogue": 235, "theme": "Palo Alto", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.exportleftovers.com/\", waiting until \"load\"\n"}
+{"base": "https://cigars.ph/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:45:40Z", "catalogue": 250, "theme": "Craft", "page_weight": 3478, "ok": true}
+{"base": "https://roseafricanfabrics.co.uk/", "rank": 10000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T10:45:41Z", "catalogue": 250, "theme": "Debut", "page_weight": 4475, "ok": true}
+{"base": "https://solaray.com/", "rank": 1000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:45:45Z", "catalogue": 250, "theme": "Solaray", "page_weight": 4250, "ok": true}
+{"base": "https://rawayat.com.pk/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:46:04Z", "catalogue": 250, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://shankyswhip.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:45:56Z", "catalogue": 7, "theme": "Greenboxdesigns", "page_weight": 1951, "ok": true}
+{"base": "https://www.livreeleve.com.br/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:45:43Z", "catalogue": 250, "theme": "Themekit template theme", "page_weight": 4398, "ok": true}
+{"base": "https://teqniaty.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:46:14Z", "catalogue": 147, "theme": "Electro Theme", "page_weight": 6049, "ok": true}
+{"base": "https://orcasportswear.store/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:46:14Z", "catalogue": 16, "theme": "saleh-dev:01151371436", "page_weight": 4265, "ok": true}
+{"base": "https://gcds.com/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:46:12Z", "catalogue": 250, "theme": "dBlank", "page_weight": 567, "ok": true}
+{"base": "https://tierrazen.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:46:15Z", "catalogue": 250, "theme": "Dawn", "page_weight": 13854, "ok": true}
+{"base": "https://account.aryacollections.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:46:45Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://www.darkhorsedirect.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:46:22Z", "catalogue": 250, "theme": "Kingdom", "page_weight": 2634, "ok": true}
+{"base": "https://www.atlasstationers.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:46:40Z", "catalogue": 250, "theme": "Enterprise", "page_weight": 9127, "ok": true}
+{"base": "https://www.cinemark.com/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:47:00Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.gajockeyshop.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:46:50Z", "catalogue": 250, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://bohooaccesorios.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:47:00Z", "catalogue": 250, "theme": "Impulse", "page_weight": 4632, "ok": true}
+{"base": "https://www.idolfusion.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:47:02Z", "catalogue": 250, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://alexanderferros.store/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:46:27Z", "catalogue": 129, "theme": "Release", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://alexanderferros.store/\", waiting until \"load\"\n"}
+{"base": "https://taveora.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:47:01Z", "catalogue": 71, "theme": "FullStack", "page_weight": 5763, "ok": true}
+{"base": "https://www.skinletics.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:46:44Z", "catalogue": 6, "theme": "Custom", "page_weight": 2488, "ok": true}
+{"base": "https://arihantbooks.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:46:42Z", "catalogue": 250, "theme": "Avone", "page_weight": 10846, "ok": true}
+{"base": "https://www.charmeddecor.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:47:17Z", "catalogue": 67, "theme": "Craft", "page_weight": 3151, "ok": true}
+{"base": "https://maisonwester.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:47:36Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://getbobblehead.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:47:33Z", "catalogue": 250, "theme": "Ascent", "page_weight": 1236, "ok": true}
+{"base": "https://soulgallery.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:47:18Z", "catalogue": 250, "theme": "Focal", "page_weight": 6072, "ok": true}
+{"base": "https://steps-eg.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:47:20Z", "catalogue": 250, "theme": "Glozin", "page_weight": 5422, "ok": true}
+{"base": "https://isabelleferland.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:47:54Z", "catalogue": 185, "theme": "Prestige", "page_weight": 4841, "ok": true}
+{"base": "https://faccelove.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:47:38Z", "catalogue": 144, "theme": "Palo Alto", "page_weight": 3620, "ok": true}
+{"base": "https://meccgiricambi.it/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:47:39Z", "catalogue": 250, "theme": "Ignite", "page_weight": 19751, "ok": true}
+{"base": "https://www.platinumfabrics.se/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:48:01Z", "catalogue": 250, "theme": "Dawn", "page_weight": 12372, "ok": true}
+{"base": "https://ohioearthfood.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:47:52Z", "catalogue": 96, "theme": "Horizon", "page_weight": 2617, "ok": true}
+{"base": "https://hwbt.shop/", "rank": 500000, "region": "africa", "countries": ["ke", "za"], "ts": "2026-12-06T10:47:47Z", "catalogue": 29, "theme": "Baseline", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hwbt.shop/\", waiting until \"load\"\n"}
+{"base": "https://shoptopcropnursery.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:48:18Z", "catalogue": 207, "theme": "Freshio", "page_weight": 3433, "ok": true}
+{"base": "https://www.lavieworld.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:48:08Z", "catalogue": 250, "theme": "Prestige", "page_weight": 10014, "ok": true}
+{"base": "https://runninglab.my/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:48:19Z", "catalogue": 250, "theme": "Enterprise", "page_weight": 6626, "ok": true}
+{"base": "https://www.shrishtijewels.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:48:15Z", "catalogue": 250, "theme": "Craft", "page_weight": 6874, "ok": true}
+{"base": "https://www.connox.be/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:48:42Z", "catalogue": 248, "theme": "Flatline Agency", "page_weight": 8313, "ok": true}
+{"base": "https://pcostowellness.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:48:32Z", "catalogue": 27, "theme": "Refresh", "page_weight": 5869, "ok": true}
+{"base": "https://kakaduplumco.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:48:41Z", "catalogue": 250, "theme": "Align", "page_weight": 4267, "ok": true}
+{"base": "https://chaussia.ma/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:48:56Z", "catalogue": 35, "theme": "Dawn", "page_weight": 2233, "ok": true}
+{"base": "https://shopbeamerview.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:49:00Z", "catalogue": 5, "theme": "Dawn", "page_weight": 2525, "ok": true}
+{"base": "https://www.butcherbox.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:48:34Z", "catalogue": 250, "theme": "Butcherbox", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.butcherbox.com/\", waiting until \"load\"\n"}
+{"base": "https://mandalascrubs.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:48:42Z", "catalogue": 250, "theme": "Prestige", "page_weight": 6202, "ok": true}
+{"base": "https://www.worklockerbm.com.au/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:49:17Z", "catalogue": 250, "theme": "Impact", "page_weight": 4232, "ok": true}
+{"base": "https://bmbmworks.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:49:11Z", "catalogue": 250, "theme": "Horizon", "page_weight": 2307, "ok": true}
+{"base": "https://vinigandra.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:49:33Z", "catalogue": 250, "theme": "Viola", "page_weight": 5413, "ok": true}
+{"base": "https://www.pinkboutique.co.uk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:49:27Z", "catalogue": 250, "theme": "Prestige", "page_weight": 4748, "ok": true}
+{"base": "https://traskperformance.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:49:32Z", "catalogue": 230, "theme": "Fashionopolism", "page_weight": 3263, "ok": true}
+{"base": "https://cocopinkstore.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:49:36Z", "catalogue": 250, "theme": "Dawn", "page_weight": 5123, "ok": true}
+{"base": "https://floresyregalospetite.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:49:38Z", "catalogue": 250, "theme": "Dawn", "page_weight": 2701, "ok": true}
+{"base": "https://neemans.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:49:32Z", "catalogue": 250, "theme": "Prestige", "page_weight": 10994, "ok": true}
+{"base": "https://simmons.co.il/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:49:57Z", "catalogue": 72, "theme": "Symmetry", "page_weight": 7396, "ok": true}
+{"base": "https://boutiquedesartsmartiaux.com/", "rank": 1000000, "region": "africa", "countries": ["ma", "tn", "dz"], "ts": "2026-12-06T10:50:08Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 9712, "ok": true}
+{"base": "https://goodnewsbrandco.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:49:59Z", "catalogue": 189, "theme": "Broadcast", "page_weight": 2005, "ok": true}
+{"base": "https://www.nairsonsfactoryshop.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:50:32Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://canlan.shop/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:50:19Z", "catalogue": 53, "theme": "Glozin", "page_weight": 2874, "ok": true}
+{"base": "https://store.401games.ca/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:50:10Z", "catalogue": 250, "theme": "District", "page_weight": 4771, "ok": true}
+{"base": "https://solla.us/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:50:29Z", "catalogue": 23, "theme": "Impulse", "page_weight": 3056, "ok": true}
+{"base": "https://whiteboardshop.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:50:08Z", "catalogue": 250, "theme": "Supply", "page_weight": 9060, "ok": true}
+{"base": "https://myfrido.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:50:53Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.mademoisellecocoboutique.fr/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:50:33Z", "catalogue": 250, "theme": "Craft", "page_weight": 4790, "ok": true}
+{"base": "https://www.naturesgrub.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:50:52Z", "catalogue": 250, "theme": "Vision", "page_weight": 3166, "ok": true}
+{"base": "https://www.michaelkorsoutlet.jp/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:50:17Z", "catalogue": 249, "theme": "Focal", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.michaelkorsoutlet.jp/\", waiting until \"load\"\n"}
+{"base": "https://www.crochetdesignpatterns.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:50:59Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://automotiveexperiences.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:51:14Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.j2wellery.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:50:54Z", "catalogue": 250, "theme": "Dawn", "page_weight": 8149, "ok": true}
+{"base": "https://allgoods.com.au/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:50:44Z", "catalogue": 250, "theme": "Testament", "page_weight": 3694, "ok": true}
+{"base": "https://liastore.co.ke/", "rank": 10000000, "region": "africa", "countries": ["ke"], "ts": "2026-12-06T10:51:14Z", "catalogue": 12, "theme": "Refresh", "page_weight": 1072, "ok": true}
+{"base": "https://www.meshki.us/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:51:21Z", "ok": false, "why": "feed HTTP 403"}
+{"base": "https://impresorasmexico.mx/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:50:51Z", "catalogue": 250, "theme": "Woodstock", "page_weight": 11302, "ok": true}
+{"base": "https://www.zudio.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:51:13Z", "catalogue": 204, "theme": "Debut", "page_weight": 1073, "ok": true}
+{"base": "https://www.domevya.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:51:16Z", "catalogue": 7, "theme": "Tinker", "page_weight": 2671, "ok": true}
+{"base": "https://zabstore.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:51:22Z", "catalogue": 250, "theme": "Dawn", "page_weight": 6037, "ok": true}
+{"base": "https://rosegallery.qa/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:51:32Z", "catalogue": 111, "theme": "Sense", "page_weight": 2304, "ok": true}
+{"base": "https://binilyas.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:51:22Z", "catalogue": 250, "theme": "Impulse", "page_weight": 5521, "ok": true}
+{"base": "https://www.lescent.com.br/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:51:26Z", "catalogue": 226, "theme": "Horizon", "page_weight": 6376, "ok": true}
+{"base": "https://scanpan.eu/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:51:38Z", "catalogue": 184, "theme": "Stretch", "page_weight": 4572, "ok": true}
+{"base": "https://auraframes.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:52:07Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://solution-orthopedique.fr/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:51:35Z", "catalogue": 250, "theme": "Candles", "page_weight": 4410, "ok": true}
+{"base": "https://freewheel.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:51:42Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3343, "ok": true}
+{"base": "https://scentsnstories.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:51:29Z", "catalogue": 207, "theme": "Expanse", "page_weight": 8108, "ok": true}
+{"base": "https://beechtree.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:52:08Z", "catalogue": 250, "theme": "Dawn", "page_weight": 1327, "ok": true}
+{"base": "https://pharmamark.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:51:53Z", "catalogue": 69, "theme": "Dawn", "page_weight": 5164, "ok": true}
+{"base": "https://onetunne.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:51:54Z", "catalogue": 7, "theme": "ONE TUNNE", "page_weight": 3500, "ok": true}
+{"base": "https://pdcustoms.co.uk/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:52:13Z", "catalogue": 250, "theme": "Rise", "page_weight": 3888, "ok": true}
+{"base": "https://ptdropouts.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:52:19Z", "catalogue": 8, "theme": "Horizon", "page_weight": 1979, "ok": true}
+{"base": "https://midnight.ma/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T10:52:08Z", "catalogue": 4, "theme": "Horizon", "page_weight": 1177, "ok": true}
+{"base": "https://wolfpak.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:52:19Z", "catalogue": 250, "theme": "Stretch", "page_weight": 4512, "ok": true}
+{"base": "https://offduty.in/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:52:25Z", "catalogue": 250, "theme": "Horizon", "page_weight": 7687, "ok": true}
+{"base": "https://www.zatcare.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:52:28Z", "catalogue": 21, "theme": "Ella", "page_weight": 7795, "ok": true}
+{"base": "https://theskinfit.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:52:29Z", "catalogue": 250, "theme": "Horizon", "page_weight": 6291, "ok": true}
+{"base": "https://www.chinyere.pk/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:52:13Z", "catalogue": 250, "theme": "Ella", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.chinyere.pk/\", waiting until \"load\"\n"}
+{"base": "https://gbnmobile.com/", "rank": 10000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T10:52:51Z", "catalogue": 109, "theme": "Dawn", "page_weight": 11392, "ok": true}
+{"base": "https://3dcarmat.com.sg/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:52:19Z", "catalogue": 250, "theme": "Impact", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://3dcarmat.com.sg/\", waiting until \"load\"\n"}
+{"base": "https://frontlineglow.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:53:22Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://www.disturbia.nl/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:52:32Z", "catalogue": 250, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.disturbia.nl/\", waiting until \"load\"\n"}
+{"base": "https://bubbabags.cl/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:53:06Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://wearpact.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:53:26Z", "ok": false, "why": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"base": "https://funlearningstore.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:52:41Z", "catalogue": 250, "theme": "Kalles", "page_weight": 24781, "ok": true}
+{"base": "https://shop-gulforchid.com/", "rank": 1000000, "region": "africa", "countries": ["ma", "eg", "tn"], "ts": "2026-12-06T10:53:20Z", "catalogue": 250, "theme": "Minimog - OS 2.0", "page_weight": 3796, "ok": true}
+{"base": "https://mydaolabs.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:53:15Z", "catalogue": 118, "theme": "Live - Merge with MDL-Oct-4048 QA Audit ", "page_weight": 3174, "ok": true}
+{"base": "https://facetron.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:53:22Z", "catalogue": 44, "theme": "Horizon", "page_weight": 1917, "ok": true}
+{"base": "https://jsterlingbooks.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:53:26Z", "catalogue": 54, "theme": "Publisher", "page_weight": 1371, "ok": true}
+{"base": "https://www.happysoft.it/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:53:25Z", "catalogue": 50, "theme": "Debut", "page_weight": 4095, "ok": true}
+{"base": "https://sagetcg.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:53:46Z", "catalogue": 97, "theme": "Concept", "page_weight": 1013, "ok": true}
+{"base": "https://www.dadducharger.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:53:55Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.stanley1913.com.br/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:53:29Z", "catalogue": 250, "theme": "Dawn", "page_weight": 5265, "ok": true}
+{"base": "https://yorkshirevalley.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:53:43Z", "catalogue": 34, "theme": "San Francisco", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://yorkshirevalley.com/\", waiting until \"load\"\n"}
+{"base": "https://neibacshop.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:53:48Z", "catalogue": 250, "theme": "Concept", "page_weight": 3921, "ok": true}
+{"base": "https://shop.greenhouseamsterdam.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:53:48Z", "catalogue": 67, "theme": "Reformation", "page_weight": 3226, "ok": true}
+{"base": "https://manzanillodevacaciones.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:54:36Z", "catalogue": 23, "theme": "Minimal", "page_weight": 2503, "ok": true}
+{"base": "https://www.cultofficial.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:54:05Z", "catalogue": 250, "theme": "Boundless", "page_weight": 5933, "ok": true}
+{"base": "https://veloisse.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:53:59Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://veloisse.com/\", waiting until \"load\"\n"}
+{"base": "https://www.maruzenjunkudo.co.jp/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:54:30Z", "catalogue": 250, "theme": "Dawn", "page_weight": 9640, "ok": true}
+{"base": "https://bhajanlyrics.com/", "rank": 500000, "region": "africa", "countries": ["ke", "mu", "za", "tz"], "ts": "2026-12-06T10:55:05Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://hellobatch.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:54:31Z", "catalogue": 28, "theme": "2.0 Starter theme", "page_weight": 178, "ok": true}
+{"base": "https://www.birdsnest.com.au/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:54:29Z", "catalogue": 250, "theme": "Palo Alto", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.birdsnest.com.au/\", waiting until \"load\"\n"}
+{"base": "https://cocochi-hirooka.jp/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:54:54Z", "catalogue": 250, "theme": "Prestige", "page_weight": 9359, "ok": true}
+{"base": "https://fabdisplays.co.za/", "rank": 50000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:54:54Z", "catalogue": 39, "theme": "Horizon", "page_weight": 2592, "ok": true}
+{"base": "https://www.99bikes.co.nz/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:55:07Z", "catalogue": 250, "theme": "Hyper", "page_weight": 13427, "ok": true}
+{"base": "https://www.bargello.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:55:26Z", "catalogue": 129, "theme": "Horizon", "page_weight": 1876, "ok": true}
+{"base": "https://krauff.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:55:18Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 9074, "ok": true}
+{"base": "https://foxyline.net/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:54:52Z", "catalogue": 24, "theme": "Minimog - OS 2.0", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://foxyline.net/\", waiting until \"load\"\n"}
+{"base": "https://www.trekkeressentials.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:55:05Z", "catalogue": 250, "theme": "Motion", "page_weight": 19376, "ok": true}
+{"base": "https://ibex.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:55:28Z", "catalogue": 112, "theme": "Ibex Shopify Theme", "page_weight": 2529, "ok": true}
+{"base": "https://www.tk-sports.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:55:36Z", "catalogue": 144, "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://www.imphair.pro/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:56:02Z", "catalogue": 35, "theme": "Eurus", "page_weight": 5830, "ok": true}
+{"base": "https://www.ingcotunisie.com/", "rank": 5000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T10:55:49Z", "catalogue": 250, "theme": "Hyper", "page_weight": 8380, "ok": true}
+{"base": "https://hug-u.2plus8.co.jp/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:55:38Z", "catalogue": 250, "theme": "Impulse", "page_weight": 12791, "ok": true}
+{"base": "https://emerald.lk/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:55:54Z", "catalogue": 250, "theme": "Impact", "page_weight": 3897, "ok": true}
+{"base": "https://www.officialvintage.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:55:56Z", "catalogue": 250, "theme": "Icon", "page_weight": 3504, "ok": true}
+{"base": "https://torontobrewing.ca/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:56:13Z", "catalogue": 250, "theme": "Empire", "page_weight": 1831, "ok": true}
+{"base": "https://www.aurafragrance.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T10:56:01Z", "catalogue": 250, "theme": "Supply", "page_weight": 1458, "ok": true}
+{"base": "https://hikingsouthafrica.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:56:53Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://eu.fossibot.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:56:21Z", "catalogue": 32, "theme": "Kalles", "page_weight": 147, "ok": true}
+{"base": "https://pangamajewelry.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:56:32Z", "catalogue": 250, "theme": "Impact", "page_weight": 5362, "ok": true}
+{"base": "https://bigkidscollectibles.com.au/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:56:40Z", "catalogue": 250, "theme": "Debut", "page_weight": 1268, "ok": true}
+{"base": "https://ronster-rides.eu/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:56:13Z", "catalogue": 17, "theme": "Concept", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://ronster-rides.eu/\", waiting until \"load\"\n"}
+{"base": "https://chunnumunnupk.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:56:53Z", "catalogue": 250, "theme": "Kalles", "page_weight": 7443, "ok": true}
+{"base": "https://hebabeauty.store/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:57:21Z", "catalogue": 48, "theme": "Heba Beauty", "page_weight": 5234, "ok": true}
+{"base": "https://waydoo.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:57:13Z", "catalogue": 69, "theme": "Impulse", "page_weight": 7879, "ok": true}
+{"base": "https://vastramay.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:56:46Z", "catalogue": 250, "theme": "Impulse", "page_weight": 5810, "ok": true}
+{"base": "https://www.wotofo.com/", "rank": 5000000, "region": "africa", "countries": ["tn", "za"], "ts": "2026-12-06T10:57:16Z", "catalogue": 160, "theme": "WOTOFO", "page_weight": 5219, "ok": true}
+{"base": "https://mymuseclo.gr/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:57:31Z", "catalogue": 250, "theme": "Horizon", "page_weight": 5653, "ok": true}
+{"base": "https://weprintupress.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:56:55Z", "catalogue": 250, "theme": "Yuva", "page_weight": 6414, "ok": true}
+{"base": "https://account.gefro.de/", "rank": 5000000, "region": "other", "ts": "2026-12-06T10:57:47Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://www.birkenstock.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:56:54Z", "catalogue": 250, "theme": "Reformation", "page_weight": 7074, "ok": true}
+{"base": "https://liska.store/", "rank": 5000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:57:33Z", "catalogue": 55, "theme": "Dawn", "page_weight": 6754, "ok": true}
+{"base": "https://etoilux.sbs/", "rank": 10000000, "region": "africa", "countries": ["gn"], "ts": "2026-12-06T10:57:33Z", "catalogue": 216, "theme": "Story Th\u00e8me", "page_weight": 1628, "ok": true}
+{"base": "https://rightangled.com/", "rank": 5000000, "region": "africa", "countries": ["ma", "dz"], "ts": "2026-12-06T10:57:48Z", "catalogue": 248, "theme": "Concept", "page_weight": 11120, "ok": true}
+{"base": "https://www.spektrame.com/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:57:50Z", "catalogue": 41, "theme": "Dawn", "page_weight": 4026, "ok": true}
+{"base": "https://www.velodrom.cc/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:57:41Z", "catalogue": 250, "theme": "Dawn", "page_weight": 4150, "ok": true}
+{"base": "https://fittedshop.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:57:45Z", "catalogue": 250, "theme": "Impulse", "page_weight": 3923, "ok": true}
+{"base": "https://onesizefashion.nl/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:57:51Z", "catalogue": 250, "theme": "Dawn", "page_weight": 5571, "ok": true}
+{"base": "https://interiorismejorditomas-shop.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:58:16Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://pushmore.it/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:58:17Z", "catalogue": 250, "theme": "Focal", "page_weight": 20603, "ok": true}
+{"base": "https://linamilano.it/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:58:10Z", "catalogue": 250, "theme": "Horizon", "page_weight": 13228, "ok": true}
+{"base": "https://nebuleusebijoux.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T10:57:48Z", "catalogue": 250, "theme": "Stretch", "page_weight": 13715, "ok": true}
+{"base": "https://beyondappliances.in/", "rank": 10000, "region": "other", "ts": "2026-12-06T10:58:12Z", "catalogue": 32, "theme": "Horizon", "page_weight": 3631, "ok": true}
+{"base": "https://www.faithandbegorra.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:58:48Z", "catalogue": 250, "theme": "Umino", "page_weight": 2502, "ok": true}
+{"base": "https://www.mgd2games.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T10:58:58Z", "ok": false, "why": "robots"}
+{"base": "https://lilpeep.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:58:45Z", "catalogue": 90, "theme": "Showcase", "page_weight": 5258, "ok": true}
+{"base": "https://www.orchid-tree.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:58:52Z", "catalogue": 250, "theme": "Ride", "page_weight": 7095, "ok": true}
+{"base": "https://saltelepaturi.ro/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:58:49Z", "catalogue": 250, "theme": "Horizon", "page_weight": 61, "ok": true}
+{"base": "https://www.skysnag.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:59:10Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://www.tunis.bio/", "rank": 10000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T10:59:07Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://myfunzy.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:58:36Z", "catalogue": 81, "theme": "Impulse", "page_weight": 7716, "ok": true}
+{"base": "https://erdoganderi.com/", "rank": 500000, "region": "africa", "countries": ["dz", "ma"], "ts": "2026-12-06T10:58:29Z", "catalogue": 43, "theme": "Xtra", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://erdoganderi.com/\", waiting until \"load\"\n"}
+{"base": "https://shop-dz.live/", "rank": 10000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:59:09Z", "catalogue": 49, "theme": "Dawn", "page_weight": 2196, "ok": true}
+{"base": "https://www.mbshoop.store/", "rank": 50000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:58:58Z", "catalogue": 4, "theme": "Dawn", "page_weight": 956, "ok": true}
+{"base": "https://www.larosabella8.com/", "rank": 50000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T10:59:12Z", "catalogue": 11, "theme": "Dawn", "page_weight": 1767, "ok": true}
+{"base": "https://leadwithlove.africa/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T10:59:12Z", "catalogue": 46, "theme": "Concept", "page_weight": 6430, "ok": true}
+{"base": "https://oromonaco.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T10:59:11Z", "catalogue": 163, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://oromonaco.com/\", waiting until \"load\"\n"}
+{"base": "https://www.cizgi3d.com.tr/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:59:42Z", "catalogue": 53, "theme": "Tinker", "page_weight": 4105, "ok": true}
+{"base": "https://moto-lounge.nl/", "rank": 50000000, "region": "other", "ts": "2026-12-06T10:59:17Z", "catalogue": 250, "theme": "Pipeline", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://moto-lounge.nl/\", waiting until \"load\"\n"}
+{"base": "https://winetribe.se/", "rank": 10000000, "region": "other", "ts": "2026-12-06T10:59:46Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://www.trollaustralia.com.au/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:59:20Z", "catalogue": 250, "theme": "TCG Sync", "page_weight": 8956, "ok": true}
+{"base": "https://intimoos.it/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:00:19Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://sparkup.hu/", "rank": 500000, "region": "other", "ts": "2026-12-06T10:59:40Z", "catalogue": 18, "theme": "Prestige", "page_weight": 5842, "ok": true}
+{"base": "https://sokenboutique.com.au/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:00:07Z", "catalogue": 235, "theme": "Concept", "page_weight": 2995, "ok": true}
+{"base": "https://printkits.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:00:05Z", "catalogue": 23, "theme": "Shapes", "page_weight": 2610, "ok": true}
+{"base": "https://thefreedomcheeks.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:00:20Z", "catalogue": 15, "ok": false, "why": "redirects to https://www.holdforeverco.com/"}
+{"base": "https://mostwishee.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:00:12Z", "catalogue": 250, "theme": "Horizon", "page_weight": 4761, "ok": true}
+{"base": "https://www.rejuvex.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:00:22Z", "catalogue": 9, "theme": "Rejuvex", "page_weight": 1595, "ok": true}
+{"base": "https://honeyhairco.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:00:24Z", "catalogue": 89, "theme": "Combine", "page_weight": 6832, "ok": true}
+{"base": "https://ririfood.fr/", "rank": 5000000, "region": "africa", "countries": ["ci"], "ts": "2026-12-06T11:00:29Z", "catalogue": 17, "theme": "Horizon", "page_weight": 3090, "ok": true}
+{"base": "https://nureh.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:00:02Z", "catalogue": 250, "theme": "Kalles", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://nureh.pk/\", waiting until \"load\"\n"}
+{"base": "https://www.pellame-eg.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:00:38Z", "catalogue": 250, "theme": "Brooklyn", "page_weight": 8663, "ok": true}
+{"base": "https://www.99store.co.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:00:45Z", "catalogue": 250, "theme": "99STore Shopify Theme", "page_weight": 2798, "ok": true}
+{"base": "https://www.xovvox.com/", "rank": 5000000, "region": "africa", "countries": ["dz"], "ts": "2026-12-06T11:01:13Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://amakipkip.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:00:56Z", "catalogue": 61, "theme": "Avone", "page_weight": 4585, "ok": true}
+{"base": "https://exclusivexcollections.myshopify.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:00:53Z", "catalogue": 209, "theme": "Horizon", "page_weight": 1031, "ok": true}
+{"base": "https://nomadwatchworks.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:00:31Z", "catalogue": 250, "theme": "Release", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://nomadwatchworks.com/\", waiting until \"load\"\n"}
+{"base": "https://trycozythings.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:01:13Z", "catalogue": 150, "theme": "Sense", "page_weight": 2243, "ok": true}
+{"base": "https://www.froggergolf.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:01:19Z", "catalogue": 32, "theme": "Minimog - OS 2.0", "page_weight": 2984, "ok": true}
+{"base": "https://zumzz.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:00:55Z", "catalogue": 15, "theme": "Kuren Solutions", "page_weight": 2781, "ok": true}
+{"base": "https://patterndraw.app/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:01:41Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://vitamoment.de/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:01:15Z", "catalogue": 194, "theme": "VitaMoment", "page_weight": 4924, "ok": true}
+{"base": "https://www.metroboutique.ch/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:01:06Z", "catalogue": 250, "theme": "Stretch", "page_weight": 3417, "ok": true}
+{"base": "https://coitonic.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:01:32Z", "catalogue": 90, "theme": "Unsen", "page_weight": 6143, "ok": true}
+{"base": "https://panthertownstudios.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:02:06Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.rani.com.tr/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:01:36Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 4086, "ok": true}
+{"base": "https://verabradley.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:01:29Z", "catalogue": 250, "theme": "X", "page_weight": 4077, "ok": true}
+{"base": "https://shop.practicalprops.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:01:48Z", "catalogue": 250, "theme": "Craft", "page_weight": 1262, "ok": true}
+{"base": "https://www.puspafurniture.in/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:01:47Z", "catalogue": 152, "theme": "Wonder", "page_weight": 3621, "ok": true}
+{"base": "https://www.puzzlesthatrock.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:01:41Z", "catalogue": 74, "theme": "Trade", "page_weight": 3132, "ok": true}
+{"base": "https://inkvader.de/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:02:15Z", "ok": false, "why": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"}
+{"base": "https://rosalindssewingroom.co.uk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:02:06Z", "catalogue": 250, "theme": "Horizon", "page_weight": 6533, "ok": true}
+{"base": "https://teannago.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:02:15Z", "catalogue": 3, "theme": "Shrine PRO", "page_weight": 1917, "ok": true}
+{"base": "https://dorado.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:02:16Z", "catalogue": 250, "theme": "Impulse", "page_weight": 5205, "ok": true}
+{"base": "https://eyeworkslondon.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:02:08Z", "catalogue": 218, "theme": "Impulse", "page_weight": 2165, "ok": true}
+{"base": "https://aloeferoxproducts.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:02:11Z", "catalogue": 131, "theme": "Dawn", "page_weight": 3173, "ok": true}
+{"base": "https://www.marzioligioielli.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:02:29Z", "catalogue": 250, "theme": "Gain", "page_weight": 7286, "ok": true}
+{"base": "https://www.justwrap.in/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:02:37Z", "catalogue": 121, "theme": "Ritual", "page_weight": 3903, "ok": true}
+{"base": "https://shopwayre.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:02:38Z", "catalogue": 33, "theme": "Showcase", "page_weight": 6958, "ok": true}
+{"base": "https://www.modwatch.co.ke/", "rank": 10000000, "region": "africa", "countries": ["ke"], "ts": "2026-12-06T11:02:38Z", "catalogue": 250, "theme": "Be Yours", "page_weight": 1853, "ok": true}
+{"base": "https://www.arecima.com/", "rank": 10000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T11:03:08Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://www.tenthousandvillages.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:02:40Z", "catalogue": 250, "theme": "Beyond", "page_weight": 2484, "ok": true}
+{"base": "https://www.nutritiongeeks.co/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:02:52Z", "catalogue": 32, "theme": "NutritionGeeks", "page_weight": 4589, "ok": true}
+{"base": "https://ilva.se/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:02:25Z", "catalogue": 250, "theme": "Enterprise", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://ilva.se/\", waiting until \"load\"\n"}
+{"base": "https://btyconcept.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:03:09Z", "catalogue": 250, "theme": "Horizon", "page_weight": 2953, "ok": true}
+{"base": "https://de.holy.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:03:25Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://moddo.io/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:03:10Z", "catalogue": 12, "theme": "Dawn", "page_weight": 991, "ok": true}
+{"base": "https://sa.lakecycling.com/", "rank": 10000000, "region": "africa", "countries": ["za", "dz"], "ts": "2026-12-06T11:03:04Z", "catalogue": 45, "theme": "Dawn", "page_weight": 2257, "ok": true}
+{"base": "https://www.hopeandplum.co/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:03:00Z", "catalogue": 200, "theme": "Prestige", "page_weight": 4342, "ok": true}
+{"base": "https://bcwineinfocentre.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:03:13Z", "catalogue": 250, "theme": "Venture", "page_weight": 1181, "ok": true}
+{"base": "https://pantalon-pro.com/", "rank": 50000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T11:03:25Z", "catalogue": 4, "theme": "Dawn", "page_weight": 1298, "ok": true}
+{"base": "https://customhoj.nl/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:03:20Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 6657, "ok": true}
+{"base": "https://aquariumfish.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:03:33Z", "catalogue": 250, "theme": "Dawn", "page_weight": 5245, "ok": true}
+{"base": "https://hanibookstore.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:03:25Z", "catalogue": 250, "theme": "Autosoe", "page_weight": 1084, "ok": true}
+{"base": "https://www.yearnskin.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:03:39Z", "catalogue": 34, "theme": "Impact", "page_weight": 4545, "ok": true}
+{"base": "https://oceanpotion.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:03:48Z", "catalogue": 61, "theme": "Be Yours", "page_weight": 6948, "ok": true}
+{"base": "https://meridianwatches.in/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:03:26Z", "catalogue": 55, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://meridianwatches.in/\", waiting until \"load\"\n"}
+{"base": "https://store.sanyo-shokai.co.jp/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:03:29Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://store.sanyo-shokai.co.jp/\", waiting until \"load\"\n"}
+{"base": "https://saanjhco.in/", "rank": 5000000, "region": "africa", "countries": ["eg", "tn", "ci", "et", "dz", "sn"], "ts": "2026-12-06T11:04:12Z", "catalogue": 77, "theme": "Fabric", "page_weight": 1832, "ok": true}
+{"base": "https://abcdresshire.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:04:06Z", "catalogue": 250, "theme": "Refresh", "page_weight": 2516, "ok": true}
+{"base": "https://haveilyra.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:04:27Z", "catalogue": 56, "theme": "Ecom Optimization", "page_weight": 5, "ok": true}
+{"base": "https://fareswatches.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:04:09Z", "catalogue": 250, "theme": "Horizon", "page_weight": 5690, "ok": true}
+{"base": "https://account.zietoon.shop/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:04:33Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://baroque.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:04:37Z", "catalogue": 250, "theme": "Prestige", "page_weight": 1528, "ok": true}
+{"base": "https://www.amolia.dk/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:04:18Z", "catalogue": 250, "theme": "Crave", "page_weight": 5554, "ok": true}
+{"base": "https://www.wildfoods.co/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:04:24Z", "catalogue": 85, "theme": "District", "page_weight": 5778, "ok": true}
+{"base": "https://www.dialcell.com.ng/", "rank": 50000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T11:04:54Z", "ok": false, "why": "URLError: <urlopen error [Errno -2] Name or service not known>"}
+{"base": "https://royal-kronleuchter.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:04:38Z", "catalogue": 38, "theme": "Royal Kronleuchter", "page_weight": 4421, "ok": true}
+{"base": "https://www.missme.com/", "rank": 500000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:04:08Z", "catalogue": 250, "theme": "Purity", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.missme.com/\", waiting until \"load\"\n"}
+{"base": "https://lukson.co/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:04:23Z", "catalogue": 250, "theme": "Avone", "page_weight": 29381, "ok": true}
+{"base": "https://theperfectpint.ph/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:04:53Z", "catalogue": 91, "theme": "Venue", "page_weight": 2359, "ok": true}
+{"base": "https://www.chamoisbuttr.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:04:52Z", "catalogue": 14, "theme": "Motion", "page_weight": 1461, "ok": true}
+{"base": "https://shop.lots.mu/", "rank": 50000000, "region": "africa", "countries": ["mu"], "ts": "2026-12-06T11:05:00Z", "catalogue": 54, "theme": "Dawn", "page_weight": 3645, "ok": true}
+{"base": "https://jarmino.de/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:05:17Z", "catalogue": 61, "theme": "Impulse", "page_weight": 3360, "ok": true}
+{"base": "https://vitalinamaroc.store/", "rank": 50000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T11:05:07Z", "catalogue": 5, "theme": "Horizon", "page_weight": 970, "ok": true}
+{"base": "https://hevias.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:05:14Z", "catalogue": 62, "theme": "Prestige", "page_weight": 5621, "ok": true}
+{"base": "https://letseatit.com.br/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:05:03Z", "catalogue": 250, "theme": "Luca", "page_weight": 7065, "ok": true}
+{"base": "https://pushgummies.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:05:22Z", "catalogue": 6, "theme": "Push Gummies", "page_weight": 1210, "ok": true}
+{"base": "https://luxessories.shop/", "rank": 10000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T11:05:36Z", "catalogue": 250, "theme": "Minimog - OS 2.0", "page_weight": 7671, "ok": true}
+{"base": "https://www.babattery.co.za/", "rank": 10000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:05:36Z", "catalogue": 92, "theme": "Dawn", "page_weight": 3840, "ok": true}
+{"base": "https://tsuchiya-kaban.jp/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:05:09Z", "catalogue": 250, "theme": "Prestige", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://tsuchiya-kaban.jp/\", waiting until \"load\"\n"}
+{"base": "https://mysterykit.co/", "rank": 1000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:05:34Z", "catalogue": 58, "theme": "Horizon", "page_weight": 3291, "ok": true}
+{"base": "https://piercingplanet.eu/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:05:43Z", "catalogue": 250, "theme": "Hyper", "page_weight": 10232, "ok": true}
+{"base": "https://pk.lamaretail.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:06:02Z", "catalogue": 250, "theme": "Lamaretail", "page_weight": 3056, "ok": true}
+{"base": "https://cooking-robots.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:06:19Z", "catalogue": 16, "theme": "Concept", "page_weight": 2817, "ok": true}
+{"base": "https://casiostore.bhawar.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:05:48Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://casiostore.bhawar.com/\", waiting until \"load\"\n"}
+{"base": "https://marlovale.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:06:10Z", "catalogue": 250, "theme": "Impulse", "page_weight": 3897, "ok": true}
+{"base": "https://www.chitalebandhu.in/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:06:05Z", "catalogue": 71, "theme": "Verve", "page_weight": 2747, "ok": true}
+{"base": "https://sylviejacques-boutique.fr/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:06:22Z", "catalogue": 250, "theme": "Impulse", "page_weight": 5545, "ok": true}
+{"base": "https://motobuys.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:06:07Z", "catalogue": 250, "theme": "Chromium", "page_weight": 11529, "ok": true}
+{"base": "https://lucyandyak.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:06:31Z", "catalogue": 247, "theme": "Dawn", "page_weight": 10184, "ok": true}
+{"base": "https://www.sorpresasatiempo.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:06:51Z", "catalogue": 250, "theme": "Yuva", "page_weight": 5094, "ok": true}
+{"base": "https://eu.boden.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:06:57Z", "catalogue": 250, "theme": "fuse2.0", "page_weight": 4718, "ok": true}
+{"base": "https://footlocker.co.il/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:06:57Z", "catalogue": 250, "theme": "Focal", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://footlocker.co.il/\", waiting until \"load\"\n"}
+{"base": "https://www.theoutbark.com.au/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:07:46Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://avimeeherbal.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:07:02Z", "catalogue": 93, "theme": "Prestige", "page_weight": 10519, "ok": true}
+{"base": "https://atabakhadra.com/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:07:26Z", "catalogue": 250, "theme": "Ella", "page_weight": 27523, "ok": true}
+{"base": "https://goldenpearl.com.pk/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:07:20Z", "catalogue": 250, "theme": "Impulse", "page_weight": 6913, "ok": true}
+{"base": "https://agarolifestyle.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:07:32Z", "catalogue": 250, "theme": "Maximize", "page_weight": 17436, "ok": true}
+{"base": "https://baraxolka.co/", "rank": 10000000, "region": "africa", "countries": ["ci", "bf"], "ts": "2026-12-06T11:07:47Z", "catalogue": 12, "theme": "theme-export-swiftbuyke-com-swiftbuy-6-5-preuv", "page_weight": 88, "ok": true}
+{"base": "https://amalfatima.store/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:07:50Z", "catalogue": 29, "theme": "Minimog - OS 2.0", "page_weight": 3092, "ok": true}
+{"base": "https://edicolaonline.it/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:06:59Z", "catalogue": 250, "theme": "Refresh", "page_weight": 34070, "ok": true}
+{"base": "https://vytron.in/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:07:53Z", "catalogue": 139, "theme": "Shrine PRO", "page_weight": 3532, "ok": true}
+{"base": "https://vetra.beer/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:07:59Z", "catalogue": 72, "theme": "Venue", "page_weight": 2777, "ok": true}
+{"base": "https://www.disfracesjarana.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:07:49Z", "catalogue": 250, "theme": "Enterprise 3dids", "page_weight": 10042, "ok": true}
+{"base": "https://www.kcfashions.com/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:08:09Z", "catalogue": 159, "theme": "Dawn", "page_weight": 2355, "ok": true}
+{"base": "https://teeshoppen.gr/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:08:19Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://business-academy.suxxeed.de/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:08:02Z", "catalogue": 32, "theme": "Horizon", "page_weight": 2846, "ok": true}
+{"base": "https://merkuryinnovations.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:08:16Z", "catalogue": 149, "theme": "Ritual", "page_weight": 1291, "ok": true}
+{"base": "https://www.manthread.in/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:31Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://noa.ma/", "rank": 5000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T11:08:06Z", "catalogue": 103, "theme": "Wonder", "page_weight": 3322, "ok": true}
+{"base": "https://imaginaryauthors.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:22Z", "catalogue": 89, "theme": "Stiletto", "page_weight": 3634, "ok": true}
+{"base": "https://miaboutiquearezzo.it/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:08:13Z", "catalogue": 250, "theme": "Reformation", "page_weight": 2237, "ok": true}
+{"base": "https://civiesstore.com/", "rank": 10000000, "region": "africa", "countries": ["ng"], "ts": "2026-12-06T11:08:25Z", "catalogue": 53, "theme": "Dawn", "page_weight": 1290, "ok": true}
+{"base": "https://catalogomibp.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:32Z", "catalogue": 236, "theme": "Craft", "page_weight": 1689, "ok": true}
+{"base": "https://www.horror-shop.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:08:31Z", "catalogue": 250, "theme": "Ignite", "page_weight": 220, "ok": true}
+{"base": "https://mother-refuge.myshopify.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:08:28Z", "catalogue": 50, "theme": "Horizon", "page_weight": 6673, "ok": true}
+{"base": "https://yesbabu.in/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:41Z", "catalogue": 250, "theme": "Dawn", "page_weight": 37695, "ok": true}
+{"base": "https://www.spaceprowardrobes.co.uk/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:08:57Z", "catalogue": 250, "theme": "Tinker", "page_weight": 3161, "ok": true}
+{"base": "https://handt.co.uk/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:48Z", "catalogue": 250, "theme": "Dawn", "page_weight": 103, "ok": true}
+{"base": "https://brohi.store/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:09:03Z", "catalogue": 5, "theme": "Minimog - OS 2.0", "page_weight": 5902, "ok": true}
+{"base": "https://www.terbodore.com/", "rank": 1000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:09:15Z", "catalogue": 143, "theme": "Impact", "page_weight": 6628, "ok": true}
+{"base": "https://www.birdwell.com/", "rank": 1000000, "region": "africa", "countries": ["tn", "dz", "ma", "eg"], "ts": "2026-12-06T11:08:54Z", "catalogue": 250, "theme": "SEED", "page_weight": 2507, "ok": true}
+{"base": "https://resorelectronics.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:09:16Z", "catalogue": 68, "theme": "Motion", "page_weight": 3595, "ok": true}
+{"base": "https://bodhitreeshop.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:09:23Z", "catalogue": 250, "theme": "Ystore", "page_weight": 4041, "ok": true}
+{"base": "https://www.inkvantage.co.zw/", "rank": 10000000, "region": "africa", "countries": ["zw"], "ts": "2026-12-06T11:09:34Z", "catalogue": 250, "theme": "Trade", "page_weight": 6884, "ok": true}
+{"base": "https://www.gaborshoes.co.uk/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:08:54Z", "catalogue": 250, "theme": "Anchor", "page_weight": 11206, "ok": true}
+{"base": "https://www.derringers.com.au/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:09:55Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://shop.bundupower.co.za/", "rank": 5000000, "region": "africa", "countries": ["za"], "ts": "2026-12-06T11:09:41Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 5192, "ok": true}
+{"base": "https://eauto.co.in/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:09:48Z", "catalogue": 250, "theme": "Warehouse", "page_weight": 7441, "ok": true}
+{"base": "https://www.babacompany.de/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:09:52Z", "catalogue": 15, "theme": "Motion", "page_weight": 2551, "ok": true}
+{"base": "https://www.leonardo.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:09:24Z", "catalogue": 250, "theme": "Focal", "page_weight": 5972, "ok": true}
+{"base": "https://calveramaroc.com/", "rank": 50000000, "region": "africa", "countries": ["ma"], "ts": "2026-12-06T11:10:06Z", "catalogue": 12, "theme": "Dawn", "page_weight": 1001, "ok": true}
+{"base": "https://www.sh-designs.store/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:10:17Z", "catalogue": 34, "theme": "Kalles", "page_weight": 3860, "ok": true}
+{"base": "https://www.nordicsocks.de/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:09:45Z", "catalogue": 98, "theme": "Turbo", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.nordicsocks.de/\", waiting until \"load\"\n"}
+{"base": "https://checkout-rules-store.myshopify.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:10:34Z", "ok": false, "why": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"base": "https://thuiswellness.nl/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:10:03Z", "catalogue": 18, "theme": "Thuiswellness Talen", "page_weight": 4265, "ok": true}
+{"base": "https://posterkings.co.uk/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:09:56Z", "catalogue": 250, "theme": "Dawn", "page_weight": 10732, "ok": true}
+{"base": "https://starninee.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:10:33Z", "catalogue": 63, "theme": "Impact", "page_weight": 5308, "ok": true}
+{"base": "https://coloksgpkecap.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:10:46Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://smartbusiness.pe/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:10:28Z", "catalogue": 250, "theme": "Dawn", "page_weight": 36717, "ok": true}
+{"base": "https://themuzzlemovement.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:10:19Z", "catalogue": 154, "theme": "Eurus", "page_weight": 6933, "ok": true}
+{"base": "https://schick.jp/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:10:51Z", "catalogue": 186, "theme": "Debut", "page_weight": 2872, "ok": true}
+{"base": "https://evasishoes.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:10:52Z", "catalogue": 7, "theme": "Dawn", "page_weight": 2737, "ok": true}
+{"base": "https://silajewelry.store/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:11:03Z", "catalogue": 250, "theme": "Horizon", "page_weight": 4944, "ok": true}
+{"base": "https://www.opalandsage.co.nz/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:11:01Z", "catalogue": 225, "theme": "Symmetry", "page_weight": 3501, "ok": true}
+{"base": "https://focusv.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:10:38Z", "catalogue": 173, "theme": "Impact", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://focusv.com/\", waiting until \"load\"\n"}
+{"base": "https://www.moshulu.co.uk/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:10:35Z", "catalogue": 250, "theme": "Anchor", "page_weight": 7730, "ok": true}
+{"base": "https://sellavinoteca.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:11:31Z", "ok": false, "why": "fewer than 3 products"}
+{"base": "https://zerakijewels.com/", "rank": 10000, "region": "other", "ts": "2026-12-06T11:11:23Z", "catalogue": 250, "theme": "Prestige", "page_weight": 4877, "ok": true}
+{"base": "https://teachly.de/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:11:23Z", "catalogue": 48, "theme": "Concept", "page_weight": 2943, "ok": true}
+{"base": "https://superstore.quidsin.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:11:16Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3698, "ok": true}
+{"base": "https://pake.jp/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:11:13Z", "catalogue": 250, "theme": "Aesthetic", "page_weight": 3512, "ok": true}
+{"base": "https://thebravastore.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:11:47Z", "catalogue": 250, "theme": "Impulse", "page_weight": 1060, "ok": true}
+{"base": "https://bigbargainswholesalegh.com/", "rank": 10000000, "region": "africa", "countries": ["gh"], "ts": "2026-12-06T11:11:48Z", "catalogue": 232, "theme": "Venture", "page_weight": 2947, "ok": true}
+{"base": "https://enchantedfandom.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:11:36Z", "catalogue": 43, "theme": "Testament", "page_weight": 1596, "ok": true}
+{"base": "https://www.sardarjibakhsh.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:12:03Z", "catalogue": 5, "theme": "Taste", "page_weight": 1148, "ok": true}
+{"base": "https://www.mlouye.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:12:01Z", "catalogue": 250, "theme": "Impact", "page_weight": 1617, "ok": true}
+{"base": "https://artismore.net/", "rank": 500000, "region": "africa", "countries": ["ao", "za"], "ts": "2026-12-06T11:11:57Z", "catalogue": 250, "theme": "Prestige", "page_weight": 5390, "ok": true}
+{"base": "https://pause.studio/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:11:31Z", "catalogue": 85, "theme": "Rhythm", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://pause.studio/\", waiting until \"load\"\n"}
+{"base": "https://faretobaby.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:12:05Z", "catalogue": 250, "theme": "Booster Premium", "page_weight": 6164, "ok": true}
+{"base": "https://lestressesasissou.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:12:00Z", "catalogue": 250, "theme": "Flux", "page_weight": 7471, "ok": true}
+{"base": "https://gstorexoraimo.com/", "rank": 10000000, "region": "africa", "countries": ["ci"], "ts": "2026-12-06T11:12:18Z", "catalogue": 227, "theme": "Dawn", "page_weight": 4032, "ok": true}
+{"base": "https://260samplesale.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:12:25Z", "catalogue": 250, "theme": "260 Sample Sale", "page_weight": 665, "ok": true}
+{"base": "https://rieker.ca/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:12:33Z", "catalogue": 250, "theme": "Stiletto", "page_weight": 5408, "ok": true}
+{"base": "https://www.sizeofficial.nl/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:12:46Z", "ok": false, "why": "feed HTTP 403"}
+{"base": "https://bellesandbrides.com.au/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:12:28Z", "catalogue": 99, "theme": "Horizon", "page_weight": 2588, "ok": true}
+{"base": "https://pruthvirajsarees.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:12:52Z", "catalogue": 250, "theme": "Horizon", "page_weight": 6295, "ok": true}
+{"base": "https://sandysdancewear.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:12:48Z", "catalogue": 250, "theme": "Symmetry", "page_weight": 2630, "ok": true}
+{"base": "https://wesmyle.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:12:47Z", "catalogue": 190, "theme": "Symmetry", "page_weight": 4014, "ok": true}
+{"base": "https://spanx.ca/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:13:12Z", "ok": false, "why": "feed HTTP 404"}
+{"base": "https://mtjonline.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:12:20Z", "catalogue": 250, "theme": "Ella", "page_weight": 2544, "ok": true}
+{"base": "https://noreaskin.com/", "rank": 10000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T11:12:56Z", "catalogue": 174, "theme": "Taste", "page_weight": 10109, "ok": true}
+{"base": "https://hotlipss.com/", "rank": 50000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:13:09Z", "catalogue": 50, "theme": "Kalles", "page_weight": 3118, "ok": true}
+{"base": "https://artklim.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:12:52Z", "catalogue": 250, "theme": "Prestige", "page_weight": 5247, "ok": true}
+{"base": "https://marivalshoponline.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:13:05Z", "catalogue": 250, "theme": "Dawn", "page_weight": 7076, "ok": true}
+{"base": "https://www.southoodeyewear.com/", "rank": 500000, "region": "africa", "countries": ["ma", "zm", "bf", "ls", "so", "mz", "cm", "ao", "et", "ke", "cd", "mg", "ly", "gh", "sn", "eg", "bw", "ng", "za", "ci"], "ts": "2026-12-06T11:13:32Z", "catalogue": 250, "theme": "Ella", "page_weight": 3661, "ok": true}
+{"base": "https://kinapparel.org/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:13:14Z", "catalogue": 250, "theme": "Impulse", "page_weight": 3712, "ok": true}
+{"base": "https://kovaipattu.com/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:13:26Z", "catalogue": 250, "theme": "Capital", "page_weight": 13756, "ok": true}
+{"base": "https://insanestone.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:13:21Z", "catalogue": 227, "theme": "Prestige", "page_weight": 3881, "ok": true}
+{"base": "https://clocky.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:13:16Z", "catalogue": 13, "theme": "Pipeline", "page_weight": 2231, "ok": true}
+{"base": "https://thebritishbeltcompany.co.uk/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:13:52Z", "catalogue": 111, "theme": "Impact", "page_weight": 3791, "ok": true}
+{"base": "https://dabdoobkidz.com/", "rank": 10000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:13:50Z", "catalogue": 250, "theme": "Be Yours", "page_weight": 13895, "ok": true}
+{"base": "https://noah-living.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:13:29Z", "catalogue": 250, "theme": "Startup", "page_weight": 4249, "ok": true}
+{"base": "https://www.shopcoveusa.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:13:54Z", "catalogue": 186, "theme": "Venture", "page_weight": 4965, "ok": true}
+{"base": "https://www.guboncho.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:14:19Z", "catalogue": 21, "theme": "Sense", "page_weight": 1981, "ok": true}
+{"base": "https://vetshop.royalcanin.jp/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:13:44Z", "catalogue": 128, "theme": "Rise", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://vetshop.royalcanin.jp/\", waiting until \"load\"\n"}
+{"base": "https://mashini.cl/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:14:11Z", "catalogue": 250, "theme": "Starlite", "page_weight": 9735, "ok": true}
+{"base": "https://lepetitemarie.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:14:24Z", "catalogue": 250, "theme": "Prestige", "page_weight": 11842, "ok": true}
+{"base": "https://pflanzenfreihaus.de/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:14:22Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3529, "ok": true}
+{"base": "https://thetruenorthgentleman.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:14:08Z", "catalogue": 250, "theme": "Nimbus", "page_weight": 6688, "ok": true}
+{"base": "https://www.bookinbloomco.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:14:34Z", "catalogue": 42, "theme": "Horizon", "page_weight": 659, "ok": true}
+{"base": "https://kidsessentials.pk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:14:41Z", "catalogue": 250, "theme": "Dawn", "page_weight": 5403, "ok": true}
+{"base": "https://www.silbonshop.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:14:47Z", "catalogue": 250, "theme": "Apollo", "page_weight": 518, "ok": true}
+{"base": "https://thenorthface.hn/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:14:50Z", "catalogue": 250, "theme": "Mode", "page_weight": 9023, "ok": true}
+{"base": "https://chaquiro.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:14:44Z", "catalogue": 210, "theme": "Allure", "page_weight": 5241, "ok": true}
+{"base": "https://www.rosebaie.com/", "rank": 5000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T11:14:50Z", "catalogue": 71, "theme": "Impact", "page_weight": 5726, "ok": true}
+{"base": "https://belcaza.fr/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:15:09Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3945, "ok": true}
+{"base": "https://rosanatunisie.com/", "rank": 5000000, "region": "africa", "countries": ["tn"], "ts": "2026-12-06T11:15:21Z", "catalogue": 19, "theme": "Refresh", "page_weight": 2727, "ok": true}
+{"base": "https://shoplivo.live/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:15:29Z", "catalogue": 7, "theme": "Dawn", "page_weight": 1385, "ok": true}
+{"base": "https://upblendoutdoors.com/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:14:44Z", "catalogue": 14, "theme": "UpBlend", "page_weight": 3884, "ok": true}
+{"base": "https://www.xtool.eu/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:15:05Z", "catalogue": 250, "theme": "Shella", "page_weight": 9774, "ok": true}
+{"base": "https://www.larrysgamestore.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:15:00Z", "catalogue": 250, "theme": "Canopy", "page_weight": 44966, "ok": true}
+{"base": "https://trailpincollective.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:15:47Z", "catalogue": 32, "theme": "Horizon", "page_weight": 1580, "ok": true}
+{"base": "https://tokotoyz.jp/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:15:46Z", "catalogue": 110, "theme": "Expanse", "page_weight": 1125, "ok": true}
+{"base": "https://www.rugsusa.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:16:07Z", "ok": false, "why": "feed HTTP 403"}
+{"base": "https://www.campusshoes.com/", "rank": 10000, "region": "other", "ts": "2026-12-06T11:15:56Z", "catalogue": 250, "theme": "Symmetry", "page_weight": 10338, "ok": true}
+{"base": "https://internetwines.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:15:58Z", "catalogue": 250, "theme": "Pipeline", "page_weight": 7911, "ok": true}
+{"base": "https://www.petpawsabilities.com/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:15:45Z", "catalogue": 25, "theme": "Dawn", "page_weight": 1993, "ok": true}
+{"base": "https://runnerz.pk/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:16:05Z", "catalogue": 98, "theme": "Tinker", "page_weight": 5632, "ok": true}
+{"base": "https://www.stopjeans.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:16:24Z", "catalogue": 250, "theme": "Ecomus", "page_weight": 4682, "ok": true}
+{"base": "https://ultrapro.co.jp/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:15:50Z", "catalogue": 250, "theme": "Cornerstone", "page_weight": 12561, "ok": true}
+{"base": "https://shop.8storeytree.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:16:08Z", "catalogue": 250, "theme": "Dawn", "page_weight": 8248, "ok": true}
+{"base": "https://cleq.de/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:16:14Z", "catalogue": 250, "theme": "Refresh", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cleq.de/\", waiting until \"load\"\n"}
+{"base": "https://www.ameparis.fr/", "rank": 500000, "region": "other", "ts": "2026-12-06T11:16:38Z", "catalogue": 250, "theme": "Stretch", "page_weight": 3013, "ok": true}
+{"base": "https://dart-oche.de/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:16:22Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://dart-oche.de/\", waiting until \"load\"\n"}
+{"base": "https://tjwholesale.pk/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:16:54Z", "catalogue": 250, "theme": "Avone OS 2.0", "page_weight": 3697, "ok": true}
+{"base": "https://shop.itfc.co.uk/", "rank": 500000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:16:54Z", "catalogue": 250, "theme": "UZ Teamstore Theme", "page_weight": 3535, "ok": true}
+{"base": "https://otsosport.us/", "rank": 10000000, "region": "other", "ts": "2026-12-06T11:16:55Z", "catalogue": 250, "theme": "Dawn", "page_weight": 3579, "ok": true}
+{"base": "https://account.dooreshair.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:17:30Z", "ok": false, "why": "feed HTTP 406"}
+{"base": "https://fashion.dukanty.com/", "rank": 5000000, "region": "africa", "countries": ["eg"], "ts": "2026-12-06T11:17:20Z", "catalogue": 250, "theme": "Dawn", "page_weight": 15272, "ok": true}
+{"base": "https://nerdygirlcrochets.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:17:22Z", "catalogue": 51, "theme": "Dawn", "page_weight": 2953, "ok": true}
+{"base": "https://www.quil-fait-bon.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:17:24Z", "catalogue": 132, "theme": "Prestige", "page_weight": 7188, "ok": true}
+{"base": "https://goddeess.com/", "rank": 50000000, "region": "other", "ts": "2026-12-06T11:17:55Z", "ok": false, "why": "feed HTTP 401"}
+{"base": "https://www.rudis.com/", "rank": 50000, "region": "other", "ts": "2026-12-06T11:17:25Z", "catalogue": 250, "theme": "CQL Propel", "page_weight": 4054, "ok": true}
+{"base": "https://purebaustore.com/", "rank": 1000000, "region": "other", "ts": "2026-12-06T11:17:14Z", "catalogue": 250, "theme": "Dawn", "ok": false, "why": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://purebaustore.com/\", waiting until \"load\"\n"}
+{"base": "https://bolleblu.md/", "rank": 5000000, "region": "other", "ts": "2026-12-06T11:17:35Z", "catalogue": 250, "theme": "Flux", "page_weight": 21940, "ok": true}
+{"base": "https://idaho-o.com/", "rank": 100000, "region": "other", "ts": "2026-12-06T11:17:50Z", "catalogue": 250, "theme": "Zenith", "page_weight": 24944, "ok": true}
