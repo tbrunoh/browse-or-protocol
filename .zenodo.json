@@ -20,14 +20,14 @@
     "Africa",
     "preregistration"
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-06",
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://osf.io/3hnbe",
+      "identifier": "10.17605/OSF.IO/3HNBE",
       "relation": "isSupplementTo",
-      "resource_type": "publication-preprint"
+      "resource_type": "publication-other"
     },
     {
       "identifier": "https://tbrunoh.github.io/browse-or-protocol/",
@@ -37,7 +37,7 @@
     {
       "identifier": "10.5281/zenodo.24643514",
       "relation": "references",
-      "resource_type": "dataset"
+      "resource_type": "software"
     }
   ],
   "notes": "Personal work by the author, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google; see the disclosure in the report."
