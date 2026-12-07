@@ -1,0 +1,47 @@
+# When Should a Shopping Agent Browse, and When Should It Use a Protocol?
+
+**Send returns questions and two-variant price checks to the merchant protocol; keep browsing for a single price on a light page and for cheapest-item searches.**
+
+On 300 live Shopify stores, the Universal Commerce Protocol answered read-only shopping questions in 8 to 10 seconds, against 66 to 68 seconds for browsing the accessibility tree, and got 10 to 11 more answers right in every 100. It did not cut the bill: neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer, and on Claude Haiku 5.5 the protocol cost about 3.2 cents per correct answer against 0.8 cents for browsing. The typical protocol run used fewer tokens; a long tail of expensive runs erased that saving.
+
+Original research by [Tom Bruno](https://tbrunoh.github.io/), 6 December 2026. Read the report: [paper/Shopping-Agent-Browse-or-Protocol.pdf](paper/Shopping-Agent-Browse-or-Protocol.pdf) or the [web version](https://tbrunoh.github.io/browse-or-protocol/). Preregistered on the Open Science Framework as *What a Web Page Costs an AI Agent to Read, and Whether a Protocol Pays Back*: [osf.io/3hnbe](https://osf.io/3hnbe), with the registration in [registration/](registration/).
+
+## Findings
+
+| | Result |
+|---|---|
+| Tokens per correct answer, protocol over browsing (registered test H5) | Claude Haiku 5.5: 1.16 (95% interval 0.98 to 1.38), 233 stores. GPT-6 Luna: 1.14 (0.95 to 1.35), 251 stores. Target of at most 0.5 not met |
+| By task, protocol over browsing | Returns policy 0.35 and 0.28; two-variant price sum 0.38 and 0.53; single named price 1.06 and 0.98; cheapest in-stock item 1.91 and 2.82 |
+| Speed and accuracy | Median run 7.6 and 9.8 seconds through the protocol against 66 and 68 for browsing; 76% against 66% correct on Claude Haiku 5.5 and 82% against 71% on GPT-6 Luna, on 751 gradable first-run tasks per model |
+| Dollars per correct answer, Claude Haiku 5.5 | $0.032 against $0.008, 3.88 times (2.64 to 5.71); 182 of 897 first protocol runs crossed the 100,000-token price band |
+| Single price lookup (H6) | Browsing is cheaper on home pages lighter than 5,146 accessibility tree tokens (3,986 to 6,585); on the returns question the protocol was cheaper at every observed page weight, so H6 fails as registered |
+| Estimator from public crawl fields | Served HTML within a median 6.4% against 17.3% for characters divided by four; accessibility tree within 21.5% without a browser (H2); 1.4 and 0.3 points lost moving between African and other pages (H3) |
+| What drives the markup bill (H4) | Platform 30.3% of the variation, country 1.5%, declared language 3.1%; ratio 6.6 (4.8 to 9.2) |
+| Regional projection (H7) | A protocol would halve an agent's tokens on a price lookup for 7.8% of African shop home pages and 5.9% of others, a gap of 1.9 points against the registered 10 |
+
+Registered hypotheses after the Holm correction: H2, H3 and H4 pass; H1, H5, H6 and H7 fail; the frontier check (27 of 36 pairs against a line of 80%) does not hold. Every change from the registration is listed in the report under Deviations and limitations.
+
+## Layout
+
+| Folder | What |
+|---|---|
+| `paper/` | The report as a PDF |
+| `registration/` | The registration filed at osf.io/3hnbe |
+| `code/store-study/` | Store sampling and prescreen (`sample_stores.py`, `prescreen.py`, `make_plan.py`), task building (`tasks.py`), the two routes and the agent loop (`routes.py`, `run.py`, `models.py`, `wba.py` for Web Bot Auth signing, `keydir/` for the public key directory), grading (`grade_v2.py`, `grade_t2.py`) and analysis (`analyze_main.py`, `h6p.py`, `region.py`, `report_stats.py`) |
+| `code/estimator/` | BigQuery steps on the HTTP Archive and Chrome UX Report (`est_sql.py`), Cloud Run jobs that count tokens (`tokenize/`), render pages (`render/`) and extract page questions (`keys/`), the fit and hypothesis tests (`est_fit.py`, `h4.R`), the H7 threshold (`h7_threshold.py`) and the page questions (`questions/`) |
+| `data/store-study/` | Every run (`main.jsonl`: tokens and cost per request, answer, outcome, grade), store plan with page weight (`main_plan.json`), tasks and ground truth (`main_tasks.jsonl`), post-run checks (`main_verify.jsonl`), returns grades from two graders (`t2_grades.jsonl`, no policy text), the pilot, and the confirmatory results (`main_results.json`, `report_stats.json`) |
+| `data/estimator/` | Labelled pages with crawl features and exact token counts (`pages_set_a_africa.parquet`, `pages_set_b_global.parquet`), out-of-fold predictions (`oof_*.parquet`), estimates for scored shop home pages (`shop_roots_scored.parquet`), page questions and answers (`qa_*.jsonl`), tokenizer calibration, and the results for H1 to H4 and H7 (`fit_results.json`, `h4_results.json`, `h7_results.json`, `h7_t2.json`) |
+
+Page text is not included; it belongs to the sites and stores. Store and page URLs, token counts, agent answers, grades and code are.
+
+## Reproduce
+
+The store study needs a Google Cloud project, API access to the models and a Web Bot Auth key: `code/store-study/gen_key.py` creates the Ed25519 key in Secret Manager, `keydir/` serves its public half, and `setup.sh` installs the browser. Keys are read from Secret Manager at run time and are not part of this repository. The estimator runs in BigQuery and Cloud Run: run the steps in `code/estimator/est_sql.py` in order, each with a cap on bytes billed, then `deploy.sh` for the three Cloud Run jobs, `est_load.py`, and `est_fit.py data | fit | h4data | score | h7`, with `h4.R` for the mixed model. Model calls in the store study cost $157.77 at list prices; the estimator cost $2.78 in model calls and about $3.96 in BigQuery.
+
+## Disclosure
+
+This is personal work, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google, and Google makes products the study measures or compares: Gemini models, Chrome, and the Universal Commerce Protocol, which Google developed with Shopify. The study uses no internal or confidential Google data and no Google funding. Model and cloud costs are paid by the author's company, Korext. Shopify's bots team was told about the study before the main run.
+
+## Licence and citation
+
+Code: Apache License 2.0 (`LICENSE`). Report, figures and data: CC BY 4.0 (`LICENSE-CONTENT.md`). Cite with `CITATION.cff`, or as: Tom Bruno (2026). When Should a Shopping Agent Browse, and When Should It Use a Protocol? https://tbrunoh.github.io/browse-or-protocol/
