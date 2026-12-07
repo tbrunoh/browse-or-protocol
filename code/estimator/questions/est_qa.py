@@ -5,7 +5,7 @@ Usage: python3 est_qa.py keys | select | answer | score
 """
 import os, sys, json, gzip, hashlib, re, time, threading, collections as C
 from concurrent.futures import ThreadPoolExecutor
-os.environ.setdefault("GCP_PROJECT", "publications-516201")
+assert os.environ.get("GCP_PROJECT"), "set GCP_PROJECT"
 from google.cloud import storage, bigquery
 import build_keys as K, score_c as S
 P = os.environ["GCP_PROJECT"]; BUCKET = f"{P}-crawl"
