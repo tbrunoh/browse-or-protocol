@@ -1,0 +1,47 @@
+{
+ "threshold_agent_browser": 3691.857787709378,
+ "threshold_ci95": [
+  2485.5422411234485,
+  4695.106728574763
+ ],
+ "calibration_stores": 292,
+ "agent_over_crawler_median_ratio": 1.099795093255769,
+ "threshold_crawler_units": 3356.8596644491463,
+ "pages": {
+  "africa": 99896,
+  "other": 316987
+ },
+ "share_africa": 0.4661720366366894,
+ "share_other": 0.44564390040586255,
+ "diff_points": 2.0528136230826832,
+ "diff_ci95": [
+  0.8988969047592652,
+  2.914996483211202
+ ],
+ "p": 1.0,
+ "by_region": {
+  "Africa": 0.4661720366366894,
+  "Asia": 0.5628219262566974,
+  "Europe": 0.48757932679594956,
+  "North America": 0.2870790846011985,
+  "Oceania": 0.36078378303088776,
+  "South America": 0.5069728381965097
+ },
+ "pages_by_region": {
+  "Europe": 134158,
+  "Africa": 99896,
+  "North America": 82682,
+  "Asia": 57060,
+  "South America": 30472,
+  "Oceania": 12615
+ },
+ "median_pred_by_region": {
+  "Africa": 3104.6104974930004,
+  "Asia": 3887.356254734953,
+  "Europe": 3284.6517631514716,
+  "North America": 2130.623513052711,
+  "Oceania": 2532.3487932058924,
+  "South America": 3401.6119417033133
+ },
+ "pass_point": false
+}

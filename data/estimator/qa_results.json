@@ -1,0 +1,94 @@
+{
+ "summary": {
+  "B|aria": {
+   "answers": 900,
+   "correct": 724,
+   "accuracy": 0.804,
+   "tokens_per_correct": 6500,
+   "by_fact": {
+    "price": 0.593,
+    "phone": 0.917,
+    "date": 0.903
+   }
+  },
+  "B|md_trafilatura": {
+   "answers": 900,
+   "correct": 198,
+   "accuracy": 0.22,
+   "tokens_per_correct": 6643,
+   "by_fact": {
+    "price": 0.297,
+    "phone": 0.23,
+    "date": 0.133
+   }
+  },
+  "B|visible_text": {
+   "answers": 900,
+   "correct": 751,
+   "accuracy": 0.834,
+   "tokens_per_correct": 2355,
+   "by_fact": {
+    "price": 0.657,
+    "phone": 0.933,
+    "date": 0.913
+   }
+  },
+  "A|aria": {
+   "answers": 150,
+   "correct": 129,
+   "accuracy": 0.86,
+   "tokens_per_correct": 6823,
+   "by_fact": {
+    "price": 0.65,
+    "phone": 0.925,
+    "date": 0.811
+   }
+  },
+  "A|md_trafilatura": {
+   "answers": 150,
+   "correct": 32,
+   "accuracy": 0.213,
+   "tokens_per_correct": 6679,
+   "by_fact": {
+    "price": 0.5,
+    "phone": 0.172,
+    "date": 0.162
+   }
+  },
+  "A|visible_text": {
+   "answers": 150,
+   "correct": 128,
+   "accuracy": 0.853,
+   "tokens_per_correct": 2306,
+   "by_fact": {
+    "price": 0.7,
+    "phone": 0.903,
+    "date": 0.811
+   }
+  }
+ },
+ "set_a_consistency": {
+  "aria": {
+   "n": 150,
+   "agreement": 0.96,
+   "acc_now": 0.86,
+   "acc_then": 0.86
+  },
+  "md_trafilatura": {
+   "n": 150,
+   "agreement": 0.98,
+   "acc_now": 0.213,
+   "acc_then": 0.22
+  }
+ },
+ "spent_usd": 2.78,
+ "calls": 3150,
+ "questions": {
+  "B|price": 100,
+  "B|phone": 100,
+  "B|date": 100,
+  "A|phone": 93,
+  "A|date": 37,
+  "A|price": 20
+ }
+}

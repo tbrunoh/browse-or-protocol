@@ -1,0 +1,29 @@
+{
+  "n": 136531,
+  "platforms": 90,
+  "countries": 101,
+  "languages": 49,
+  "estimate": {
+    "ratio": 6.615508,
+    "platform": 0.30343,
+    "country": 0.014671,
+    "language": 0.031195
+  },
+  "ratio_ci95": [4.762031, 9.192822],
+  "p": 0.004975,
+  "pass": true,
+  "by_set": {
+    "A": {
+      "ratio": 7.30838,
+      "platform": 0.323696,
+      "country": 0.010583,
+      "language": 0.033708
+    },
+    "B": {
+      "ratio": 6.754882,
+      "platform": 0.299281,
+      "country": 0.016617,
+      "language": 0.027689
+    }
+  }
+}
