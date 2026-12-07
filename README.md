@@ -30,7 +30,7 @@ Registered hypotheses after the Holm correction: H2, H3 and H4 pass; H1, H5, H6 
 | Folder | What |
 |---|---|
 | `paper/` | The report as a PDF |
-| `registration/` | The registration filed at osf.io/3hnbe and its dated update of 6 December 2026 |
+| `registration/` | The registration filed at osf.io/3hnbe and its dated updates of 6 and 7 December 2026 |
 | `code/store-study/` | Store sampling and prescreen (`sample_stores.py`, `prescreen.py`, `make_plan.py`), task building (`tasks.py`), the two routes and the agent loop (`routes.py`, `run.py`, `models.py`, `wba.py` for Web Bot Auth signing, `keydir/` for the public key directory), grading (`grade_v2.py`, `grade_t2.py`) and analysis (`analyze_main.py`, `h6p.py`, `region.py`, `report_stats.py`) |
 | `code/estimator/` | BigQuery steps on the HTTP Archive and Chrome UX Report (`est_sql.py`), Cloud Run jobs that count tokens (`tokenize/`), render pages (`render/`) and extract page questions (`keys/`), the fit and hypothesis tests (`est_fit.py`, `h4.R`), the H7 threshold (`h7_threshold.py`) and the page questions (`questions/`) |
 | `data/store-study/` | Every run (`main.jsonl`: tokens and cost per request, answer, outcome, grade), store plan with page weight (`main_plan.json`), tasks and ground truth (`main_tasks.jsonl`), post-run checks (`main_verify.jsonl`), returns grades from two graders (`t2_grades.jsonl`, no policy text), the pilot, and the confirmatory results (`main_results.json`, `report_stats.json`) |
