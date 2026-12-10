@@ -1,0 +1,121 @@
+name: zenodo-release
+# Archives each GitHub release on Zenodo as a new version of the existing record:
+# the source zip and the report PDF, with metadata from .zenodo.json.
+# Replaces Zenodo's own GitHub link, which archives the zip only.
+# Needs the repository secret ZENODO_TOKEN (scopes deposit:write and deposit:actions).
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag to archive
+        required: true
+      dry_run:
+        description: Build the draft version, check it, then discard it without publishing
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency: zenodo-release
+env:
+  ZENODO_CONCEPT: "24917821"
+  REPORT_PDF: "paper/Shopping-Agent-Browse-or-Protocol.pdf"
+  KEEP_V: "false"
+  DATE_IS_RELEASE: "false"
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
+      - name: Archive on Zenodo
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          git archive --format=zip --prefix="$REPO-$TAG/" -o "/tmp/$REPO-$TAG.zip" HEAD
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, sys, urllib.error, urllib.parse, urllib.request
+          API = "https://zenodo.org/api"
+          tok = os.environ.get("ZENODO_TOKEN", "")
+          if not tok:
+              sys.exit("ZENODO_TOKEN is not set")
+          tag, repo = os.environ["TAG"], os.environ["REPO"]
+          dry = os.environ.get("DRY_RUN", "false") == "true"
+          concept = os.environ["ZENODO_CONCEPT"]
+          def call(method, url, body=None, raw=None, ok=(200, 201, 202, 204)):
+              h = {"Authorization": "Bearer " + tok}
+              data = raw
+              if body is not None:
+                  data = json.dumps(body).encode(); h["Content-Type"] = "application/json"
+              elif raw is not None:
+                  h["Content-Type"] = "application/octet-stream"
+              req = urllib.request.Request(url, data=data, method=method, headers=h)
+              try:
+                  with urllib.request.urlopen(req, timeout=600) as r:
+                      t = r.read()
+                      return json.loads(t) if t else {}
+              except urllib.error.HTTPError as e:
+                  sys.exit(f"{method} {url.split('?')[0]} failed: {e.code} {e.read().decode()[:600]}")
+          version = tag if os.environ.get("KEEP_V") == "true" else tag.lstrip("v")
+          hits = call("GET", f"{API}/records?q=conceptrecid:{concept}")["hits"]["hits"]
+          if len(hits) != 1:
+              sys.exit(f"expected one latest record for concept {concept}, found {len(hits)}")
+          latest = hits[0]
+          if not dry and str(latest["metadata"].get("version", "")).split(" ")[0] == version:
+              sys.exit(f"Zenodo already has version {version} (record {latest['id']}); nothing to do")
+          files = [f"/tmp/{repo}-{tag}.zip", os.environ["REPORT_PDF"]]
+          for f in files:
+              if not os.path.isfile(f) or os.path.getsize(f) == 0:
+                  sys.exit(f"missing file: {f}")
+          draft = None
+          try:
+              nv = call("POST", f"{API}/deposit/depositions/{latest['id']}/actions/newversion")
+              draft_url = nv["links"]["latest_draft"]
+              draft = call("GET", draft_url)
+              for old in draft.get("files", []):
+                  call("DELETE", f"{draft_url}/files/{old['id']}")
+              bucket = draft["links"]["bucket"]
+              for f in files:
+                  with open(f, "rb") as fh:
+                      blob = fh.read()
+                  name = os.path.basename(f)
+                  up = call("PUT", f"{bucket}/{urllib.parse.quote(name)}", raw=blob)
+                  want = hashlib.md5(blob).hexdigest()
+                  if up.get("checksum", "").split(":")[-1] != want:
+                      sys.exit(f"checksum mismatch on {name}")
+              meta = dict(draft["metadata"])
+              for k in ("doi", "prereserve_doi"):
+                  meta.pop(k, None)
+              if os.path.isfile(".zenodo.json"):
+                  meta.update(json.load(open(".zenodo.json")))
+              meta["version"] = version
+              if os.environ.get("DATE_IS_RELEASE") == "true":
+                  meta["publication_date"] = datetime.date.today().isoformat()
+              saved = call("PUT", draft_url, body={"metadata": meta})
+              got = sorted(x["filename"] for x in call("GET", f"{draft_url}/files"))
+              if got != sorted(os.path.basename(f) for f in files):
+                  sys.exit(f"draft holds {got}")
+              print("draft", saved["id"], "| version", saved["metadata"]["version"], "| type",
+                    saved["metadata"].get("upload_type"), saved["metadata"].get("publication_type", ""),
+                    "| date", saved["metadata"]["publication_date"], "| files", got)
+              if dry:
+                  call("DELETE", draft_url)
+                  draft = None
+                  print("dry run: draft discarded, nothing published")
+              else:
+                  pub = call("POST", f"{draft_url}/actions/publish")
+                  draft = None
+                  print("published", pub.get("doi"), pub["links"].get("html", ""))
+          finally:
+              if draft is not None:
+                  try:
+                      call("DELETE", draft["links"]["self"])
+                      print("failed run: draft discarded")
+                  except SystemExit:
+                      print("failed run: draft", draft.get("id"), "left on Zenodo; discard it there")
+          PY
