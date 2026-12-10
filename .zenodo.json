@@ -22,7 +22,7 @@
     "preregistration"
   ],
   "version": "1.0.3",
-  "publication_date": "2026-12-07",
+  "publication_date": "2026-12-06",
   "language": "eng",
   "related_identifiers": [
     {
@@ -38,7 +38,7 @@
     {
       "identifier": "10.5281/zenodo.24643514",
       "relation": "references",
-      "resource_type": "software"
+      "resource_type": "publication-report"
     }
   ],
   "notes": "Personal work by the author, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google; see the disclosure in the report."
