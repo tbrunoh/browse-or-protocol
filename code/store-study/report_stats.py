@@ -54,7 +54,7 @@ def dist(vals):
     if not n:
         return {}
     top = vals[int(0.95 * n):]
-    return {"n": n, "median": vals[n // 2], "mean": round(sum(vals) / n), "p90": vals[int(0.9 * n)],
+    return {"n": n, "median": S.median(vals), "mean": round(sum(vals) / n), "p90": vals[int(0.9 * n)],
             "p99": vals[min(n - 1, int(0.99 * n))], "top5pct_share": round(sum(top) / sum(vals), 3)}
 
 
